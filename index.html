@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Line Three</title><meta name="description" content="The answer is right. One line is not."><meta name="robots" content="noindex"><meta name="theme-color" content="#1B1220"><link rel="icon" href="icon.svg"><meta property="og:title" content="Line Three"><meta property="og:description" content="The answer is right. One line is not."><meta property="og:image" content="https://denizegememetoglu.github.io/line-three/og.png"><meta property="og:url" content="https://denizegememetoglu.github.io/line-three/">
+<link rel="stylesheet" href="katex/katex.min.css"><style>@font-face{font-family:Br;font-weight:200 800;src:url("fonts/bricolage-grotesque-latin-wght-normal.woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2212}@font-face{font-family:Br;font-weight:200 800;src:url("fonts/bricolage-grotesque-latin-ext-wght-normal.woff2");unicode-range:U+0100-02BA}
+:root{--ink:#1B1220;--ground:#1B1220;--paper:#FFF8F4;--pad:64px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--ground);color:var(--ink);font-family:Br,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#app{height:100vh;min-height:600px;display:flex;flex-direction:column}
+.top{position:relative;flex:0 0 196px}
+.brand{position:absolute;left:var(--pad);top:22px;display:flex;gap:10px;align-items:center;font-weight:800;font-size:20px}
+h1{position:absolute;left:var(--pad);top:70px;font-size:66px;font-weight:800;letter-spacing:-.025em;line-height:1}
+.sub{position:absolute;left:var(--pad);top:146px;font-size:21px;font-weight:500}
+#rows{position:relative;flex:1;display:flex;flex-direction:column}
+.row{position:relative;flex:1;display:flex;align-items:center;border:0;color:var(--ink);font:inherit;text-align:left;cursor:pointer;width:100%;-webkit-tap-highlight-color:transparent}
+.row:not([aria-disabled=true]):hover,.row:not([aria-disabled=true]):active{box-shadow:inset 0 0 0 4px var(--ink)}
+.row:focus-visible{outline:0;box-shadow:inset 0 0 0 4px var(--ink),inset 0 0 0 8px var(--paper)}
+.row[aria-disabled=true]{cursor:default}
+.sign{position:absolute;left:var(--pad);font-size:40px;width:56px;text-align:center}
+.m{position:absolute;left:calc(var(--pad) + 84px);font-size:46px;white-space:nowrap}.row .katex{font-size:1em}
+.val{position:absolute;right:calc(100% - 880px);font-size:96px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.say{position:absolute;left:1040px;right:var(--pad);top:10px;font-size:20px;line-height:1.35;pointer-events:none;z-index:2}
+.say>*{pointer-events:auto}
+.say b{display:block;font-size:34px;font-weight:800;line-height:1.1;margin-bottom:6px}
+.say p+p{margin-top:12px}
+.gapword{display:block;font-size:26px;font-weight:800;margin-top:16px}
+.act{display:inline-block;margin:10px 26px 0 0;border:0;background:none;color:var(--ink);font:800 21px Br,sans-serif;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;cursor:pointer;min-height:44px}
+.act:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* the x control: one swatch per x, each in the colour a correct line has there */
+.xbar{flex:0 0 96px;display:flex;align-items:stretch;background:var(--ground);color:var(--paper);padding:14px var(--pad);gap:18px}
+.xbar .lab{align-self:center;font-weight:800;font-size:30px;min-width:120px;white-space:nowrap}
+.track{position:relative;flex:1;display:flex;touch-action:none;cursor:ew-resize}
+.track i{flex:1;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;font-size:20px;color:var(--ink)}
+.thumb{position:absolute;top:-8px;bottom:-8px;border:4px solid var(--paper);pointer-events:none}
+.track:focus-visible{outline:3px solid var(--paper);outline-offset:10px}
+.xbar.off>*{visibility:hidden}
+@media(max-width:1100px) and (min-width:701px){:root{--pad:32px}h1{font-size:52px}.m{font-size:34px;left:calc(var(--pad) + 62px)}.sign{font-size:30px;width:44px}.val{font-size:68px;right:calc(100% - 610px)}.say{left:750px;font-size:17px}.say b{font-size:26px}.gapword{font-size:21px}}
+@media(max-width:700px){:root{--pad:14px}
+.top{flex-basis:288px}.brand{top:14px;font-size:17px}h1{top:52px;font-size:34px;right:var(--pad)}.sub{top:92px;font-size:15px}
+.say{position:absolute;left:var(--pad);top:-174px;font-size:16px;line-height:1.3}.say b{display:inline;font-size:20px;margin-right:6px}.say p+p{margin-top:8px}.act{margin-top:2px;font-size:17px}.gapword{display:block;font-size:16px;margin:4px 0 0}
+.sign{font-size:22px;width:26px}.m{font-size:22px;left:48px}.val{font-size:44px;right:48px}
+.xbar{flex-basis:104px;flex-direction:column;gap:6px;padding:8px var(--pad) 12px}.xbar .lab{align-self:flex-start;font-size:20px}.track i{font-size:16px}.thumb{top:-4px;bottom:-4px;border-width:3px}}
+</style>
+<div id="app"><div class="top"><div class="brand"><img src="icon.svg" width="28" height="28" alt="">Line Three</div><h1></h1><p class="sub"></p></div>
+<main id="rows"><div class="say" aria-live="polite"></div></main>
+<div class="xbar off"><span class="lab"></span><div class="track" role="slider" tabindex="0" aria-label="Value of x"><span class="thumb"></span></div></div></div>
+<script>const DATA={"number":{"lines":["<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">3</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"minner\"><span class=\"mopen delimcenter\" style=\"top:0em;\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">2</span><span class=\"mclose delimcenter\" style=\"top:0em;\">)</span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"minner\"><span class=\"mopen delimcenter\" style=\"top:0em;\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">1</span><span class=\"mclose delimcenter\" style=\"top:0em;\">)</span></span></span></span></span>","<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">3</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">6</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2</span><span class=\"mspace\" style=\"margin-right:0.1667em;\"></span><span class=\"minner\"><span class=\"mopen delimcenter\" style=\"top:0em;\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mord\">1</span><span class=\"mclose delimcenter\" style=\"top:0em;\">)</span></span></span></span></span>","<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">3</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">6</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">2</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">2</span></span></span></span>","<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">8</span></span></span></span>"],"t":{"ok":true,"xs":[-2,-1,0,1,2,3,4,5,6],"problem":["6","7","8","9","10","11","12","13","14"],"lines":[["6","7","8","9","10","11","12","13","14"],["6","7","8","9","10","11","12","13","14"],["2","3","4","5","6","7","8","9","10"],["6","7","8","9","10","11","12","13","14"]],"same":[true,true,false,true],"links":[true,false,false],"gaps":[null,null,"4",null]},"bad":2,"name":"Sign slip","why":"A sign changed somewhere in this step, so this line no longer matches the one before it.","hints":["Follow each minus sign down from the line above.","A minus can flip when it meets a bracket or when a term moves across the equals sign.","Look at 2. Which sign should it carry after this step, and which one does your line have?"]},"plain":{"lines":["<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">2</span><span class=\"mopen\">(</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:1em;vertical-align:-0.25em;\"></span><span class=\"mord\">3</span><span class=\"mclose\">)</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">4</span></span></span></span>","<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">2</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">6</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">4</span></span></span></span>","<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">2</span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6667em;vertical-align:-0.0833em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">−</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.6444em;\"></span><span class=\"mord\">2</span></span></span></span>","<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">x</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\"></span><span class=\"mord\">−</span><span class=\"mord\">2</span></span></span></span>"],"t":null,"bad":2,"name":"Sign slip","why":"A sign changed somewhere in this step, so this line no longer matches the one before it.","hints":["Follow each minus sign down from the line above."]}},SIGN={"eq":"<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.3669em;\"></span><span class=\"mrel\">=</span></span></span></span>","ne":"<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.8889em;vertical-align:-0.1944em;\"></span><span class=\"mrel\"><span class=\"mrel\"><span class=\"mord katex-vbox\"><span class=\"katex-thinbox\"><span class=\"rlap\"><span class=\"katex-strut\" style=\"height:0.8889em;vertical-align:-0.1944em;\"></span><span class=\"katex-inner\"><span class=\"mord\"><span class=\"mrel\"></span></span></span><span class=\"katex-fix\"></span></span></span></span></span><span class=\"mspace nobreak\"></span><span class=\"mrel\">=</span></span></span></span></span>","iff":"<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.3669em;\"></span><span class=\"mrel\">⇔</span></span></span></span>","niff":"<span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.3669em;\"></span><span class=\"mrel amsrm\">⇎</span></span></span></span>"};
+const q=new URLSearchParams(location.hash.slice(1)), D=DATA[q.get('kind')||'number'], N=D.lines.length, B=D.bad;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s);
+const xs=D.t?D.t.xs:[0];
+// ---- colour is the value ----
+// One warm family, orchid to apricot. Lightness rises with the value, so order survives without hue.
+const all=D.t?[...D.t.problem,...D.t.lines.flat()].map(Number):[0,1];
+const LO=Math.min(...all), HI=Math.max(...all);
+const scale=v=>{const t=(v-LO)/(HI-LO); return [0.625+0.315*t, 0.15-0.055*t, (340+95*t)%360];};
+const css=([l,c,h])=>'oklch('+l.toFixed(4)+' '+c.toFixed(4)+' '+h.toFixed(2)+')';
+const colour=v=>css(scale(v));
+const FLAT={same:css([0.86,0.085,55]), ne:css([0.66,0.15,350]), unread:css([0.76,0,0])};
+window.palette=()=>[...new Set(all)].sort((a,b)=>a-b).map(v=>({v,css:colour(v),oklch:scale(v)}));
+const num=(col,x)=>{const lo=Math.max(0,Math.min(xs.length-2,Math.floor(x-xs[0]))), f=x-xs[0]-lo; return Number(col[lo])*(1-f)+Number(col[lo+1])*f;};
+const near=x=>Math.max(0,Math.min(xs.length-1,Math.round(x-xs[0])));
+const S={state:'before',p:0,x:2,held:null,nudge:0,hint:-1};
+const rows=D.lines.map((m,i)=>{const b=document.createElement('button');b.className='row';
+  b.innerHTML='<span class="sign"></span><span class="m">'+m+'</span><span class="val"></span>';b.onclick=()=>pick(i);$('#rows').appendChild(b);return b;});
+const track=$('.track'), thumb=$('.thumb');
+if(D.t){xs.forEach((x,k)=>{const s=document.createElement('i');s.textContent=x;s.style.background=colour(Number(D.t.problem[k]));track.insertBefore(s,thumb);});
+  track.setAttribute('aria-valuemin',xs[0]);track.setAttribute('aria-valuemax',xs[xs.length-1]);}
+function draw(){
+  const right=S.state==='right', held=S.state==='held', phone=innerWidth<700, slip=(phone?30:112)*S.p;
+  const claim=D.t?colour(num(D.t.problem,S.x)):FLAT.same;
+  document.querySelector('.top').style.background=claim; $('#rows').style.background='var(--ground)';
+  document.querySelector('.xbar').style.background=right&&D.t?'var(--ground)':right&&!D.t?FLAT.unread:claim;
+  rows.forEach((row,i)=>{
+    const bad=right&&i===B, unread=right&&!D.t&&i>B;
+    // the line takes its own colour as it slips: the colour sweeps through every value on the way
+    let bg=claim;
+    if(right){ if(D.t){ if(!D.t.same[i]) bg=colour(num(D.t.problem,S.x)*(1-Math.min(1,S.p))+num(D.t.lines[i],S.x)*Math.min(1,S.p)); }
+      else if(S.p>.5) bg=i===B?FLAT.ne:unread?FLAT.unread:FLAT.same; }
+    row.style.background=bg;
+    row.style.transform='translateX('+(bad?slip:i===S.held?S.nudge:0)+'px)';
+    row.setAttribute('aria-disabled',right);
+    const same=!right||S.p<.5||!i||(D.t?D.t.links[i-1]:i!==B);
+    row.querySelector('.sign').innerHTML=!i||unread?'':D.t?(same?SIGN.eq:SIGN.ne):(same?SIGN.iff:SIGN.niff);
+    const show=D.t&&(right?S.p>.35:held&&(i===S.held||i===S.held-1));
+    const val=show?D.t.lines[i][near(S.x)]:'';
+    row.querySelector('.val').textContent=val;
+    row.setAttribute('aria-label','Line '+(i+1)+(val?', equals '+val+' when x is '+xs[near(S.x)]:'')+(right?(bad?', not equal to the line above':unread?', not checked':''):''));
+  });
+  const bar=$('.xbar'); bar.classList.toggle('off',!(right&&D.t));
+  if(D.t){const n=xs.length;thumb.style.left=((S.x-xs[0])/n*100)+'%';thumb.style.width=(100/n)+'%';
+    $('.lab').textContent='x = '+xs[near(S.x)];track.setAttribute('aria-valuenow',xs[near(S.x)]);}
+}
+function words(){
+  const right=S.state==='right', held=S.state==='held', late=held&&S.held>B, nth=['first','second','third','fourth'];
+  $('h1').textContent=right?'The '+nth[B]+' line slipped.':held?(late?'Look higher.':'The '+nth[S.held]+' line holds.'):'Which line is wrong?';
+  $('.sub').textContent=right&&D.t&&D.t.same[N-1]?'The last one still lands on the right answer.':!right&&!held?(q.get('kind')==='plain'?'Pick the first line that breaks.':'The answer is right. Pick the line that is not.'):held?(late?'It starts before this one.':S.held===0?'It is where the working starts.':'It equals the line above.'):'';
+  const g=D.t&&D.t.gaps[B];
+  $('.say').innerHTML=right
+    ?'<p><b>'+D.name+'. </b>'+D.why+'</p>'+(g&&S.hint<0?'<span class="gapword">Always '+g+' apart.</span>':'')+(S.hint>=0?'<p>'+D.hints[S.hint]+'</p>':'')+(S.hint<D.hints.length-1?'<button class="act" id="hint">Hint</button>':'')+'<button class="act" id="again">Again</button><button class="act" id="next">Next one</button>'
+    :'<button class="act" id="show">Show me</button>';
+  const h=$('#hint'); if(h)h.onclick=()=>{S.hint++;words();};
+  const nx=$('#next'); if(nx)nx.onclick=()=>{location.hash=q.get('kind')==='plain'?'':'kind=plain';location.reload();}; const a=$('#again'); if(a)a.onclick=()=>{Object.assign(S,{state:'before',p:0,hint:-1,held:null,x:2});words();draw();};
+  const s=$('#show'); if(s)s.onclick=()=>reveal();
+}
+// cubic-bezier(.6,0,.2,1); wait 120ms, travel 520ms to 7% past, settle 180ms
+const bez=(t)=>{const f=(a,b,u)=>3*a*u*(1-u)*(1-u)+3*b*u*u*(1-u)+u*u*u;let lo=0,hi=1;for(let k=0;k<24;k++){const m=(lo+hi)/2;f(.6,.2,m)<t?lo=m:hi=m;}return f(0,1,lo);};
+const pull=(ms)=>ms<=120?0:ms<=640?1.07*bez((ms-120)/520):ms<=820?1.07-.07*(1-Math.pow(1-(ms-640)/180,2)):1;
+let raf=0;
+function run(dur,step){cancelAnimationFrame(raf);const t0=performance.now();(function f(t){const ms=Math.max(0,Math.min(dur,t-t0));step(ms);draw();if(ms<dur)raf=requestAnimationFrame(f);})(t0);}
+function reveal(){S.state='right';S.held=null;S.nudge=0;words();if(reduce){S.p=1;draw();return;}run(820,ms=>S.p=pull(ms));}
+const spring=(ms)=>30*Math.sin(ms/420*Math.PI*3)*Math.pow(1-ms/420,2);
+function pick(i){if(S.state==='right')return;if(i===B)return reveal();S.state='held';S.held=i;words();if(reduce||i>B){draw();return;}run(420,ms=>S.nudge=spring(ms));}
+const clampX=x=>Math.max(xs[0],Math.min(xs[xs.length-1],x));
+const at=e=>{const r=track.getBoundingClientRect();return clampX(xs[0]+(e.clientX-r.left)/r.width*xs.length-.5);};
+let drag=false;
+track.onpointerdown=e=>{cancelAnimationFrame(raf);S.p=1;drag=true;track.setPointerCapture(e.pointerId);S.x=at(e);draw();};
+track.onpointermove=e=>{if(drag){S.x=at(e);draw();}};
+track.onpointerup=track.onpointercancel=()=>{if(!drag)return;drag=false;const from=S.x,to=Math.round(S.x);if(reduce){S.x=to;draw();return;}run(140,ms=>S.x=from+(to-from)*ms/140);};
+track.onkeydown=e=>{const d={ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1}[e.key];if(!d&&e.key!=='Home'&&e.key!=='End')return;e.preventDefault();S.x=d?clampX(Math.round(S.x)+d):e.key==='Home'?xs[0]:xs[xs.length-1];draw();};
+window.proto={seek(ms){S.state='right';S.p=pull(ms);words();draw();},x(v){S.x=v;draw();}};
+addEventListener('resize',draw);
+S.state=q.get('state')||'before'; if(q.get('held'))S.held=Number(q.get('held'));
+S.p=S.state==='right'?1:0; if(q.get('x'))S.x=Number(q.get('x')); if(q.get('hint'))S.hint=Number(q.get('hint'));
+words(); draw();
+</script></html>
