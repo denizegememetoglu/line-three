@@ -6,6 +6,8 @@ Type your maths working line by line. Line Three finds the first line that break
 
 **Try it:** https://denizegememetoglu.github.io/line-three/
 
+**Demo video (1:31):** https://youtu.be/GndSmuywjlU
+
 The first screen is a puzzle: four lines, a right answer, and one line that is wrong. Pick it, then slide `x` along the bottom.
 
 ## The problem
