@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./fonts.css";
+@import "./styles.css";
+
+@theme inline {
+  --color-fg: var(--ink);
+  --color-fg2: var(--ink-2);
+  --color-rule: var(--rule);
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+}

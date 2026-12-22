@@ -1,0 +1,327 @@
+{
+ "problem": {
+  "id": "alg-simplify-05",
+  "topic": "algebra",
+  "type": "simplify",
+  "title": "Distribute with a minus sign",
+  "prompt": "Simplify 3(x + 2) - 2(x - 1)",
+  "expr": "3(x + 2) - 2(x - 1)",
+  "equation": null,
+  "var": "x",
+  "difficulty": 2,
+  "reference_steps": [
+   "3x + 6 - 2x + 2",
+   "x + 8"
+  ],
+  "answer": "x + 8",
+  "skills": [
+   "distribution",
+   "signs"
+  ]
+ },
+ "lines": [
+  "3(x + 2) - 2(x - 1)",
+  "3x + 6 - 2(x - 1)",
+  "3x + 6 - 2x - 2",
+  "x + 8"
+ ],
+ "previews": {
+  "3(x + 2) - 2(x - 1)": "3 \\left(x + 2\\right) - 2 \\left(x - 1\\right)",
+  "3x + 6 - 2(x - 1)": "3 x + 6 - 2 \\left(x - 1\\right)",
+  "3x + 6 - 2x - 2": "3 x + 6 - 2 x - 2",
+  "x + 8": "x + 8"
+ },
+ "results": [
+  {
+   "ok": false,
+   "final_status": "incorrect",
+   "first_error_index": 2,
+   "steps": [
+    {
+     "index": 0,
+     "input": "3(x + 2) - 2(x - 1)",
+     "latex": "3 \\left(x + 2\\right) - 2 \\left(x - 1\\right)",
+     "status": "restatement",
+     "detail": ""
+    },
+    {
+     "index": 1,
+     "input": "3x + 6 - 2(x - 1)",
+     "latex": "3 x + 6 - 2 \\left(x - 1\\right)",
+     "status": "valid",
+     "detail": ""
+    },
+    {
+     "index": 2,
+     "input": "3x + 6 - 2x - 2",
+     "latex": "3 x + 6 - 2 x - 2",
+     "status": "invalid",
+     "detail": "This line is not equal to the line before it."
+    },
+    {
+     "index": 3,
+     "input": "x + 8",
+     "latex": "",
+     "status": "not_checked",
+     "detail": "Fix the earlier line first."
+    }
+   ],
+   "diagnosis": {
+    "type": "sign_error",
+    "label": "A plus or minus flipped",
+    "confidence": 0.8,
+    "explanation": "The minus in front of the bracket belongs to everything inside it.",
+    "explanation_marked": "The minus in front of the bracket belongs to everything inside it.",
+    "focus": "2"
+   },
+   "hint": "Look at the step where you opened -2(x - 1).",
+   "hint_marked": "Look at the step where you opened `-2(x - 1)`.",
+   "hint_level": 1,
+   "max_hint_level": 3,
+   "notes": [],
+   "elapsed_ms": 0
+  },
+  {
+   "ok": false,
+   "final_status": "incorrect",
+   "first_error_index": 2,
+   "steps": [
+    {
+     "index": 0,
+     "input": "3(x + 2) - 2(x - 1)",
+     "latex": "3 \\left(x + 2\\right) - 2 \\left(x - 1\\right)",
+     "status": "restatement",
+     "detail": ""
+    },
+    {
+     "index": 1,
+     "input": "3x + 6 - 2(x - 1)",
+     "latex": "3 x + 6 - 2 \\left(x - 1\\right)",
+     "status": "valid",
+     "detail": ""
+    },
+    {
+     "index": 2,
+     "input": "3x + 6 - 2x - 2",
+     "latex": "3 x + 6 - 2 x - 2",
+     "status": "invalid",
+     "detail": "This line is not equal to the line before it."
+    },
+    {
+     "index": 3,
+     "input": "x + 8",
+     "latex": "",
+     "status": "not_checked",
+     "detail": "Fix the earlier line first."
+    }
+   ],
+   "diagnosis": {
+    "type": "sign_error",
+    "label": "A plus or minus flipped",
+    "confidence": 0.8,
+    "explanation": "The minus in front of the bracket belongs to everything inside it.",
+    "explanation_marked": "The minus in front of the bracket belongs to everything inside it.",
+    "focus": "2"
+   },
+   "hint": "-5(x - 4) becomes -5x + 20, because minus times minus gives plus.",
+   "hint_marked": "`-5(x - 4)` becomes `-5x + 20`, because minus times minus gives plus.",
+   "hint_level": 2,
+   "max_hint_level": 3,
+   "notes": [],
+   "elapsed_ms": 0
+  },
+  {
+   "ok": false,
+   "final_status": "incorrect",
+   "first_error_index": 2,
+   "steps": [
+    {
+     "index": 0,
+     "input": "3(x + 2) - 2(x - 1)",
+     "latex": "3 \\left(x + 2\\right) - 2 \\left(x - 1\\right)",
+     "status": "restatement",
+     "detail": ""
+    },
+    {
+     "index": 1,
+     "input": "3x + 6 - 2(x - 1)",
+     "latex": "3 x + 6 - 2 \\left(x - 1\\right)",
+     "status": "valid",
+     "detail": ""
+    },
+    {
+     "index": 2,
+     "input": "3x + 6 - 2x - 2",
+     "latex": "3 x + 6 - 2 x - 2",
+     "status": "invalid",
+     "detail": "This line is not equal to the line before it."
+    },
+    {
+     "index": 3,
+     "input": "x + 8",
+     "latex": "",
+     "status": "not_checked",
+     "detail": "Fix the earlier line first."
+    }
+   ],
+   "diagnosis": {
+    "type": "sign_error",
+    "label": "A plus or minus flipped",
+    "confidence": 0.8,
+    "explanation": "The minus in front of the bracket belongs to everything inside it.",
+    "explanation_marked": "The minus in front of the bracket belongs to everything inside it.",
+    "focus": "2"
+   },
+   "hint": "What does -2 do to the -1 inside (x - 1)?",
+   "hint_marked": "What does `-2` do to the `-1` inside `(x - 1)`?",
+   "hint_level": 3,
+   "max_hint_level": 3,
+   "notes": [],
+   "elapsed_ms": 0
+  }
+ ],
+ "table": {
+  "ok": true,
+  "xs": [
+   -5,
+   -4,
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "problem": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "lines": [
+   [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   [
+    "-1",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ]
+  ],
+  "same": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "links": [
+   true,
+   false,
+   false
+  ],
+  "gaps": [
+   null,
+   null,
+   "4",
+   null
+  ]
+ },
+ "probes": [
+  {
+   "ok": false
+  },
+  {
+   "ok": true,
+   "kind": "same",
+   "above_index": null,
+   "type": "value",
+   "x": "2",
+   "above": "10",
+   "line": "10"
+  },
+  {
+   "ok": true,
+   "kind": "differ",
+   "above_index": 1,
+   "type": "value",
+   "x": "2",
+   "above": "10",
+   "line": "6"
+  },
+  {
+   "ok": false
+  }
+ ]
+}

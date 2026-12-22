@@ -1,0 +1,280 @@
+[
+  {
+    "id": "demo-chain-factor",
+    "problem_id": "deriv-chain-02",
+    "title": "Forgot the inner derivative",
+    "steps": [
+      "cos(3x^2) * d/dx(3x^2)",
+      "cos(3x^2)"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "missing_chain_rule",
+    "story": "Forgot to multiply by the derivative of the inside, 3x^2."
+  },
+  {
+    "id": "demo-chain-power",
+    "problem_id": "deriv-chain-02",
+    "title": "Power rule slip on the inner function",
+    "steps": [
+      "cos(3x^2) * d/dx(3x^2)",
+      "cos(3x^2) * 3x",
+      "3x cos(3x^2)"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "power_rule_error",
+    "story": "Differentiated 3x^2 as 3x, forgetting to bring the 2 down."
+  },
+  {
+    "id": "demo-chain-power5",
+    "problem_id": "deriv-chain-01",
+    "title": "Chain rule left out",
+    "steps": [
+      "5(2x + 1)^4"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "missing_chain_rule",
+    "story": "Used the power rule on the outside and stopped, skipping the inner 2x + 1."
+  },
+  {
+    "id": "demo-product-prime",
+    "problem_id": "deriv-product-01",
+    "title": "Product rule as f' times g'",
+    "steps": [
+      "d/dx(x^2) d/dx(sin(x))",
+      "2x cos(x)"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "product_rule_error",
+    "story": "Differentiated both factors and multiplied the results instead of using the product rule."
+  },
+  {
+    "id": "demo-quotient-swap",
+    "problem_id": "deriv-quotient-01",
+    "title": "Quotient rule numerator in the wrong order",
+    "steps": [
+      "(x d/dx(x^2 + 1) - d/dx(x)(x^2 + 1))/(x^2 + 1)^2",
+      "(2x^2 - x^2 - 1)/(x^2 + 1)^2",
+      "(x^2 - 1)/(x^2 + 1)^2"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "quotient_rule_error",
+    "story": "Wrote f g' - f' g on top instead of f' g - f g'."
+  },
+  {
+    "id": "demo-trig-sign",
+    "problem_id": "deriv-combo-02",
+    "title": "Cosine derivative with the wrong sign",
+    "steps": [
+      "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+      "cos(x) cos(2x) + sin(x) * sin(2x) * 2",
+      "cos(x) cos(2x) + 2 sin(x) sin(2x)"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "trig_derivative_error",
+    "story": "Wrote the derivative of cos(2x) as +sin(2x) instead of -sin(2x)."
+  },
+  {
+    "id": "demo-exp-coefficient",
+    "problem_id": "deriv-exp-01",
+    "title": "Exponential rate dropped",
+    "steps": [
+      "5 e^(2x)"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "exp_log_error",
+    "story": "Said e^(2x) is its own derivative and forgot the factor 2 from the exponent."
+  },
+  {
+    "id": "demo-ln-one",
+    "problem_id": "deriv-product-02",
+    "title": "Derivative of ln(x) written as 1",
+    "steps": [
+      "d/dx(x) ln(x) + x d/dx(ln(x))",
+      "ln(x) + x * 1",
+      "ln(x) + x"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "exp_log_error",
+    "story": "Took the derivative of ln(x) to be 1 instead of 1/x."
+  },
+  {
+    "id": "demo-power-exponent",
+    "problem_id": "deriv-power-01",
+    "title": "Exponent not lowered",
+    "steps": [
+      "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "5x^5 - 6x + 4"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "power_rule_error",
+    "story": "Multiplied by the exponent but forgot to subtract 1 from it."
+  },
+  {
+    "id": "demo-power-dropped",
+    "problem_id": "deriv-power-01",
+    "title": "A term vanished",
+    "steps": [
+      "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "5x^4 - 6x"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "dropped_term",
+    "story": "The derivative of 4x went missing, so the +4 never made it to the answer."
+  },
+  {
+    "id": "demo-integral-usub",
+    "problem_id": "int-usub-01",
+    "title": "Integrated only the cosine",
+    "steps": [
+      "2x sin(x^2) + C"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "integration_error",
+    "story": "Integrated cos(x^2) but left the 2x outside, ignoring the substitution."
+  },
+  {
+    "id": "demo-integral-exp",
+    "problem_id": "int-exp-01",
+    "title": "Forgot to divide by the rate",
+    "steps": [
+      "4e^(3x) + C"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "integration_error",
+    "story": "Integrated e^(3x) as itself and forgot to divide by 3."
+  },
+  {
+    "id": "demo-sign-distribute",
+    "problem_id": "alg-simplify-05",
+    "title": "Minus sign not distributed",
+    "steps": [
+      "3x + 6 - 2x - 2",
+      "x + 4"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "sign_error",
+    "story": "The minus in front of 2(x - 1) only flipped the first term."
+  },
+  {
+    "id": "demo-sign-roots",
+    "problem_id": "eq-quad-01",
+    "title": "Factors read as the wrong roots",
+    "steps": [
+      "(x - 2)(x - 3) = 0",
+      "x = -2 or x = -3"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "sign_error",
+    "story": "Read the roots of (x - 2)(x - 3) = 0 as -2 and -3."
+  },
+  {
+    "id": "demo-arithmetic",
+    "problem_id": "eq-linear-01",
+    "title": "Subtraction slip",
+    "steps": [
+      "3x = 15",
+      "x = 4"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "arithmetic_slip",
+    "story": "Divided 15 by 3 and got 4."
+  },
+  {
+    "id": "demo-distribution",
+    "problem_id": "alg-expand-01",
+    "title": "Multiplied only the first term",
+    "steps": [
+      "3(x^2 + x - 2)",
+      "3x^2 + x - 2"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "distribution_error",
+    "story": "Multiplied the 3 into x^2 only and left the other terms alone."
+  },
+  {
+    "id": "demo-exponent-add",
+    "problem_id": "alg-simplify-03",
+    "title": "Multiplied the exponents",
+    "steps": [
+      "x^6 / x^4",
+      "x^2"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "exponent_rule_error",
+    "story": "Multiplied the exponents in x^2 * x^3 instead of adding them."
+  },
+  {
+    "id": "demo-fraction-add",
+    "problem_id": "alg-simplify-04",
+    "title": "Added tops and bottoms",
+    "steps": [
+      "2/(2x + 1)"
+    ],
+    "expected_first_error_index": 0,
+    "expected_type": "fraction_error",
+    "story": "Added numerators and denominators separately: 1/a + 1/b became 2/(a + b)."
+  },
+  {
+    "id": "demo-dropped-foil",
+    "problem_id": "alg-expand-03",
+    "title": "Last term lost in FOIL",
+    "steps": [
+      "x^2 + 5x - 2x - 10",
+      "x^2 + 3x"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "dropped_term",
+    "story": "Combined the middle terms and forgot the -10."
+  },
+  {
+    "id": "demo-one-sided",
+    "problem_id": "eq-linear-02",
+    "title": "Added to one side only",
+    "steps": [
+      "2x - 6 = x + 4",
+      "x - 6 = 4",
+      "x = 4"
+    ],
+    "expected_first_error_index": 2,
+    "expected_type": "invalid_equation_step",
+    "story": "Added 6 to the left side only, so the two sides are no longer equal."
+  },
+  {
+    "id": "demo-lost-x",
+    "problem_id": "eq-quad-02",
+    "title": "Divided both sides by x",
+    "steps": [
+      "x^2 = 5x",
+      "x = 5"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "lost_solution",
+    "story": "Divided both sides by x and lost the solution x = 0."
+  },
+  {
+    "id": "demo-lost-x-cubic",
+    "problem_id": "eq-quad-06",
+    "title": "Divided away the root at zero",
+    "steps": [
+      "x^3 = 4x",
+      "x^2 = 4",
+      "x = 2 or x = -2"
+    ],
+    "expected_first_error_index": 1,
+    "expected_type": "lost_solution",
+    "story": "Divided by x on both sides, which silently threw away x = 0."
+  },
+  {
+    "id": "demo-extraneous",
+    "problem_id": "eq-radical-01",
+    "title": "Kept an extraneous root",
+    "steps": [
+      "x + 2 = x^2",
+      "(x - 2)(x + 1) = 0",
+      "x = 2 or x = -1"
+    ],
+    "expected_first_error_index": 2,
+    "expected_type": "extraneous_solution",
+    "story": "Squared both sides and never checked that x = -1 fails in the original equation."
+  }
+]

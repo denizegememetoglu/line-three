@@ -1,0 +1,4 @@
+sympy==1.14.0
+numpy>=2
+matplotlib>=3.9
+pytest>=8

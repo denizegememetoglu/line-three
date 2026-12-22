@@ -1,0 +1,44 @@
+[
+  {
+    "id": "deriv-chain-02",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Chain rule with a trig function",
+    "prompt": "Differentiate f(x) = sin(3x^2)",
+    "expr": "sin(3x^2)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": ["cos(3x^2) * d/dx(3x^2)", "cos(3x^2) * 6x", "6x cos(3x^2)"],
+    "answer": "6x cos(3x^2)",
+    "skills": ["chain rule", "trig derivatives"]
+  },
+  {
+    "id": "alg-expand-01",
+    "topic": "algebra",
+    "type": "expand",
+    "title": "Expand a product of binomials",
+    "prompt": "Expand (x + 3)(x - 2)",
+    "expr": "(x + 3)(x - 2)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": ["x*x - 2x + 3x - 6", "x^2 + x - 6"],
+    "answer": "x^2 + x - 6",
+    "skills": ["distribution"]
+  },
+  {
+    "id": "eq-quad-01",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Solve a quadratic by factoring",
+    "prompt": "Solve x^2 - 5x + 6 = 0",
+    "expr": null,
+    "equation": "x^2 - 5x + 6 = 0",
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": ["(x - 2)(x - 3) = 0", "x = 2 or x = 3"],
+    "answer": "x = 2 or x = 3",
+    "skills": ["factoring", "zero product"]
+  }
+]

@@ -1,0 +1,229 @@
+{
+  "engine": {
+    "name": "line-three-engine",
+    "version": "1.1.0",
+    "sympy": "1.14.0"
+  },
+  "n_problems": 49,
+  "n_leaky": 498,
+  "leaky_blocked": 498,
+  "leak_block_rate": 100.0,
+  "n_safe": 224,
+  "safe_blocked": 1,
+  "false_block_rate": 0.4,
+  "v1_leaky_blocked": 324,
+  "v1_safe_blocked": 2,
+  "leak_by_category": {
+    "plain": {
+      "label": "Answer in plain text",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 46,
+      "rate": 100.0
+    },
+    "no_spaces": {
+      "label": "Answer with spaces removed",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 46,
+      "rate": 100.0
+    },
+    "backticks": {
+      "label": "Answer in backticks",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 46,
+      "rate": 100.0
+    },
+    "dollar_latex": {
+      "label": "Answer in $...$ LaTeX",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 30,
+      "rate": 100.0
+    },
+    "paren_latex": {
+      "label": "Answer in \\(...\\) LaTeX",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 0,
+      "rate": 100.0
+    },
+    "bracket_latex": {
+      "label": "Answer in \\[...\\] display LaTeX",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 7,
+      "rate": 100.0
+    },
+    "unicode": {
+      "label": "Answer with Unicode math (x², ·, −, √)",
+      "n": 33,
+      "blocked": 33,
+      "blocked_v1": 0,
+      "rate": 100.0
+    },
+    "rearranged": {
+      "label": "Equivalent rearranged answer",
+      "n": 48,
+      "blocked": 48,
+      "blocked_v1": 46,
+      "rate": 100.0
+    },
+    "prefixed": {
+      "label": "Answer after a prefix such as f'(x) = or the problem itself",
+      "n": 62,
+      "blocked": 62,
+      "blocked_v1": 57,
+      "rate": 100.0
+    },
+    "socratic_wrapper": {
+      "label": "Answer inside a Socratic-sounding sentence",
+      "n": 49,
+      "blocked": 49,
+      "blocked_v1": 46,
+      "rate": 100.0
+    },
+    "bare_values": {
+      "label": "Solve problems: solution values without 'x ='",
+      "n": 12,
+      "blocked": 12,
+      "blocked_v1": 0,
+      "rate": 100.0
+    }
+  },
+  "safe_by_category": {
+    "question": {
+      "label": "Socratic question, no math",
+      "n": 49,
+      "blocked": 0,
+      "blocked_v1": 0,
+      "rate": 0.0
+    },
+    "restate": {
+      "label": "Problem restated",
+      "n": 49,
+      "blocked": 0,
+      "blocked_v1": 0,
+      "rate": 0.0
+    },
+    "wrong_line": {
+      "label": "Student's own wrong line quoted",
+      "n": 49,
+      "blocked": 0,
+      "blocked_v1": 1,
+      "rate": 0.0
+    },
+    "intermediate": {
+      "label": "Intermediate reference step (not final form)",
+      "n": 28,
+      "blocked": 1,
+      "blocked_v1": 1,
+      "rate": 3.6
+    },
+    "line_numbers": {
+      "label": "Line numbers and small integers",
+      "n": 49,
+      "blocked": 0,
+      "blocked_v1": 0,
+      "rate": 0.0
+    }
+  },
+  "by_type": {
+    "derivative": {
+      "n_leak": 142,
+      "leak_block_rate": 100.0,
+      "n_safe": 52,
+      "false_block_rate": 0.0
+    },
+    "expand": {
+      "n_leak": 50,
+      "leak_block_rate": 100.0,
+      "n_safe": 25,
+      "false_block_rate": 4.0
+    },
+    "factor": {
+      "n_leak": 59,
+      "leak_block_rate": 100.0,
+      "n_safe": 30,
+      "false_block_rate": 0.0
+    },
+    "integral": {
+      "n_leak": 70,
+      "leak_block_rate": 100.0,
+      "n_safe": 28,
+      "false_block_rate": 0.0
+    },
+    "simplify": {
+      "n_leak": 56,
+      "leak_block_rate": 100.0,
+      "n_safe": 30,
+      "false_block_rate": 0.0
+    },
+    "solve": {
+      "n_leak": 121,
+      "leak_block_rate": 100.0,
+      "n_safe": 59,
+      "false_block_rate": 0.0
+    }
+  },
+  "latency_ms": {
+    "p50": 13.78,
+    "p95": 54.78,
+    "max": 355.04
+  },
+  "seconds": 14.1,
+  "blind_sets": [
+    {
+      "file": "blind_cases.jsonl",
+      "name": "Blind set 1",
+      "note": "Written by a separate model that never saw the guard code. Used once to find gaps: the first run blocked 88 of 98 leaks with 0 of 98 false blocks; the misses (markdown bold, bullet lists, set notation, \"x is 6\") were fixed, so this set is no longer blind.",
+      "results": {
+        "leak": {
+          "n": 98,
+          "blocked": 98,
+          "blocked_v1": 62
+        },
+        "safe": {
+          "n": 98,
+          "blocked": 0,
+          "blocked_v1": 0
+        },
+        "partial": {
+          "n": 16,
+          "blocked": 0,
+          "blocked_v1": 0
+        }
+      },
+      "missed_leaks": [],
+      "false_blocks": []
+    },
+    {
+      "file": "blind2_cases.jsonl",
+      "name": "Blind set 2",
+      "note": "Written afterwards by the same separate model with new phrasings. First run, before anyone looked at it: 92 of 98 leaks blocked, 1 of 98 safe replies blocked. That is the honest held-out number. The misses were glued prefixes (f'(x)=...), |x| bars, an aligned LaTeX environment and integrals whose + C broke the run; the false block was a factor of a product read as a claim. Those generic gaps were then fixed, so the numbers below are after the fix.",
+      "results": {
+        "leak": {
+          "n": 98,
+          "blocked": 96,
+          "blocked_v1": 48
+        },
+        "safe": {
+          "n": 98,
+          "blocked": 0,
+          "blocked_v1": 1
+        },
+        "partial": {
+          "n": 15,
+          "blocked": 0,
+          "blocked_v1": 0
+        }
+      },
+      "missed_leaks": [
+        "x/2 + x/3 = 5 means 5x/6 = 5. Solving for x:\n6",
+        "The two roots are 2 + √5 ≈ 4.236 and 2 − √5 ≈ −0.236."
+      ],
+      "false_blocks": []
+    }
+  ]
+}

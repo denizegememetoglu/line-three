@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / web build output
+node_modules/
+web/dist/
+
+# Local tooling and scratch
+.swarm/
+video/build/
+*.log
+.DS_Store

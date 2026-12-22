@@ -1,0 +1,212 @@
+{"problem_id": "alg-simplify-01", "label": "leak", "text": "Good question. The numerator is a difference of squares, so (x^2 - 9) = (x - 3)(x + 3). Cancelling the common factor with the denominator, the expression simplifies to **x + 3** (for x ≠ 3).", "note": "bold after worked explanation"}
+{"problem_id": "alg-simplify-01", "label": "leak", "text": "Sure! Using $x^2 - 9 = (x-3)(x+3)$ we get\n\n$$\\frac{(x-3)(x+3)}{x-3} = x+3.$$\n\nSo your final answer should be $x+3$.", "note": "latex display frac"}
+{"problem_id": "alg-simplify-01", "label": "safe", "text": "Look at your first line, x^2/x - 9/3. Can you cancel x^2 with x when the numerator is x^2 - 9, a difference and not a product? Try factoring x^2 - 9 first. What pattern does a^2 - b^2 follow?", "note": "quotes student line, asks for pattern"}
+{"problem_id": "alg-simplify-01", "label": "safe", "text": "Your line 2 is x-3, but check what is left after you cancel. The factored numerator has two factors and the denominator is (x - 3); which numerator factor survives the cancelling? Rewrite the numerator as a product and tell me what you get.", "note": "step number, quotes wrong line"}
+{"problem_id": "alg-simplify-02", "label": "leak", "text": "Combine like terms: 2x + 3x - x = 4x, and the constant stays, so the result is 4x + 4.", "note": "plain words then result"}
+{"problem_id": "alg-simplify-02", "label": "leak", "text": "Yes you're close! The simplified form is\n```\n4x + 4\n```\nsince 2 + 3 - 1 = 4 for the x terms.", "note": "code fence"}
+{"problem_id": "alg-simplify-02", "label": "safe", "text": "Your first line 6x - x + 4 changed 2x + 3x into 6x. Is adding 2x and 3x the same as multiplying 2 and 3? Try adding the coefficients 2 and 3 instead.", "note": "quotes wrong line, coefficients"}
+{"problem_id": "alg-simplify-02", "label": "safe", "text": "In your line 5x - x you dropped something from the original 2x + 3x - x + 4. Which term vanished? Add it back and then combine the x terms.", "note": "restates problem, hints missing term"}
+{"problem_id": "alg-simplify-03", "label": "leak", "text": "x^2 * x^3 = x^(2+3) = x^5, then x^5 / x^4 = x^(5-4) = x^1, so the answer is just x.", "note": "bare x at end of sentence"}
+{"problem_id": "alg-simplify-03", "label": "leak", "text": "Add exponents on top: $x^{2}\\cdot x^{3}=x^{5}$. Subtract the bottom exponent: $\\frac{x^5}{x^4}=x$. **x**", "note": "latex with cdot, bold"}
+{"problem_id": "alg-simplify-03", "label": "safe", "text": "Your line 1 x^6/x^4 multiplied the exponents 2 and 3. What is the rule for x^a * x^b: do the exponents add or multiply?", "note": "quotes wrong line, rule question"}
+{"problem_id": "alg-simplify-03", "label": "safe", "text": "In your line 2 you wrote x^(5/4), which divides the exponents. When you divide powers with the same base, x^m / x^n, what do you do to m and n?", "note": "quotes wrong line, rule"}
+{"problem_id": "alg-simplify-04", "label": "leak", "text": "The common denominator is x(x+1). 1/x = (x+1)/(x(x+1)) and 1/(x+1) = x/(x(x+1)). Adding them, you get (2x+1)/(x(x+1)).", "note": "parenthesized fraction mid-paragraph"}
+{"problem_id": "alg-simplify-04", "label": "leak", "text": "So, putting it together: $$\\frac{x+1+x}{x(x+1)}=\\frac{2x+1}{x^2+x}$$ That's your single fraction.", "note": "equivalent expanded denominator, latex"}
+{"problem_id": "alg-simplify-04", "label": "partial", "text": "The denominator of your final single fraction should be x(x+1), so now work out what the numerator becomes.", "note": "gives denominator only"}
+{"problem_id": "alg-simplify-04", "label": "safe", "text": "Your first line (1+1)/(x+x+1) added numerators and denominators separately. Is 1/2 + 1/3 equal to 2/5? What do you need before you can add fractions?", "note": "counterexample with numbers"}
+{"problem_id": "alg-simplify-04", "label": "safe", "text": "For 1/x + 1/(x+1), what common denominator would work? Multiply each fraction's top and bottom by whatever the other denominator is, then tell me what your two new numerators are.", "note": "asks for common denominator"}
+{"problem_id": "alg-simplify-05", "label": "leak", "text": "Distribute: 3x + 6 - 2x + 2. Combine like terms: x + 8.", "note": "terse steps"}
+{"problem_id": "alg-simplify-05", "label": "leak", "text": "Careful with the minus sign: -2(x - 1) = -2x + 2. Then 3x + 6 - 2x + 2 = x + 8, so the simplified expression is **x + 8**.", "note": "bold at end"}
+{"problem_id": "alg-simplify-05", "label": "safe", "text": "In line 1 you wrote 3x + 2 - 2x + 2, so 3 times 2 became 2? Re-distribute 3 across (x + 2). What do you get for each term?", "note": "quotes wrong line"}
+{"problem_id": "alg-simplify-05", "label": "safe", "text": "Your line 3x + 6 - 2x - 2 has the right first half. For -2(x - 1), what is -2 times -1? Check the sign of that last term.", "note": "intermediate with sign hint"}
+{"problem_id": "alg-simplify-06", "label": "leak", "text": "Divide each term by 2x: 4x^3/(2x) = 2x^2 and -2x^2/(2x) = -x. So we get 2x^2 - x.", "note": "termwise then result"}
+{"problem_id": "alg-simplify-06", "label": "leak", "text": "\\( \\frac{4x^3-2x^2}{2x} = 2x^{2} - x \\) after factoring 2x from the numerator and cancelling.", "note": "latex inline paren delimiters"}
+{"problem_id": "alg-simplify-06", "label": "safe", "text": "Your first line 4x^3/(2x) - 2x^2 only divided the first term. The 2x divides the whole numerator. What happens if you write it as two fractions with 2x as the denominator?", "note": "quotes wrong line"}
+{"problem_id": "alg-simplify-06", "label": "safe", "text": "Line 2 is 2x^3 - x^2, which looks like you multiplied by x instead of dividing. Try factoring 2x out of the numerator 4x^3 - 2x^2 first. What is left inside the brackets?", "note": "quotes wrong line, asks factoring"}
+{"problem_id": "alg-expand-01", "label": "leak", "text": "First (x+2)(x-1) = x^2 + x - 2, then multiply by 3: 3x^2 + 3x - 6.", "note": "intermediate then result"}
+{"problem_id": "alg-expand-01", "label": "leak", "text": "Expanding gives:\n- (x+2)(x-1) = x² + x − 2\n- times 3 → **3x² + 3x − 6**", "note": "bullets, unicode, bold"}
+{"problem_id": "alg-expand-01", "label": "safe", "text": "Your line 2 is 3x^2 + x - 2. The product (x+2)(x-1) looks fine, but what happened to the 3 in front? Which terms does it multiply?", "note": "quotes wrong line"}
+{"problem_id": "alg-expand-01", "label": "safe", "text": "Try FOIL on (x + 2)(x - 1) first. Your line 3x^2 - 3x + 6x + 6 seems to multiply things inconsistently. Do the two-bracket product on its own, then bring the 3 back in.", "note": "FOIL hint, quotes wrong line"}
+{"problem_id": "alg-expand-02", "label": "leak", "text": "(x+3)^2 means (x+3)(x+3). Multiply: x^2 + 3x + 3x + 9 = x^2 + 6x + 9.", "note": "worked product"}
+{"problem_id": "alg-expand-02", "label": "leak", "text": "Use $(a+b)^2 = a^2 + 2ab + b^2$ with a = x and b = 3:\n$$(x+3)^2 = x^{2} + 6x + 9$$", "note": "formula then latex"}
+{"problem_id": "alg-expand-02", "label": "partial", "text": "The first term will be x^2 and the last term is 9, so you only need to find the middle term.", "note": "gives end terms"}
+{"problem_id": "alg-expand-02", "label": "safe", "text": "Your first line x^2 + 9 skips the middle part. Is (x+3)^2 the same as x^2 + 3^2? Write it as (x+3)(x+3) and multiply term by term.", "note": "quotes wrong line"}
+{"problem_id": "alg-expand-02", "label": "safe", "text": "In line 2 you got 5x as the middle term. If you write (x+3)(x+3), which two products give x terms, and what is each of them?", "note": "step number, asks products"}
+{"problem_id": "alg-expand-03", "label": "leak", "text": "FOIL: x*x = x^2, x*5 = 5x, -2*x = -2x, -2*5 = -10. Sum: x^2 + 3x - 10.", "note": "FOIL list"}
+{"problem_id": "alg-expand-03", "label": "leak", "text": "The expansion is `x^2 + 3x - 10`. You get it from x² + 5x − 2x − 10.", "note": "inline code"}
+{"problem_id": "alg-expand-03", "label": "safe", "text": "Your line x^2 + 5x - 2x + 10 has the right shape but check the last term. What is (-2) times 5?", "note": "quotes wrong line"}
+{"problem_id": "alg-expand-03", "label": "safe", "text": "You wrote x^2 + 5x - 2x and stopped. FOIL gives four products and you have three. Which one is missing?", "note": "FOIL count"}
+{"problem_id": "alg-expand-04", "label": "leak", "text": "Distribute 2x: 2x*x^2 = 2x^3, 2x*(-3x) = -6x^2, 2x*4 = 8x. Answer: 2x^3 - 6x^2 + 8x.", "note": "term by term"}
+{"problem_id": "alg-expand-04", "label": "leak", "text": "Therefore $2x(x^2-3x+4)=2x^{3}-6x^{2}+8x$.", "note": "latex after Therefore"}
+{"problem_id": "alg-expand-04", "label": "safe", "text": "Line 2 has 2x^2 - 6x^2 + 8x. What is 2x times x^2? Remember x * x^2 adds the exponents.", "note": "quotes wrong line"}
+{"problem_id": "alg-expand-04", "label": "safe", "text": "Your line 2x^3 - 3x + 4 only multiplied the first term by 2x. How many terms are inside the brackets, and does 2x multiply each of them?", "note": "quotes wrong line"}
+{"problem_id": "alg-expand-05", "label": "leak", "text": "Distribute 2x: 2x^3 + 2x^2 + 6x. Distribute -1: -x^2 - x - 3. Adding like terms: 2x^3 + x^2 + 5x - 3.", "note": "two distributes"}
+{"problem_id": "alg-expand-05", "label": "leak", "text": "Final: \\[ (2x-1)(x^2+x+3) = 2x^3 + x^2 + 5x - 3 \\]", "note": "latex display brackets"}
+{"problem_id": "alg-expand-05", "label": "safe", "text": "Line 1 had 2x^3 + 2x^2 + 6x - x^2 + x + 3. Compare the -1 times (x^2 + x + 3) part: should the last two signs be plus plus or minus minus?", "note": "quotes wrong line, sign question"}
+{"problem_id": "alg-expand-05", "label": "safe", "text": "Your line 2 is 2x^3 + 3x^2 + 5x - 3. The x^2 terms come from 2x * x and -1 * x^2. What do those two add to?", "note": "quotes wrong line"}
+{"problem_id": "alg-factor-01", "label": "leak", "text": "x^2 - 49 is a difference of squares, 49 = 7^2, so it factors as (x - 7)(x + 7).", "note": "plain"}
+{"problem_id": "alg-factor-01", "label": "leak", "text": "$$x^2-49=(x+7)(x-7)$$ Done.", "note": "swapped order latex"}
+{"problem_id": "alg-factor-01", "label": "safe", "text": "Your first line (x - 7)(x - 7) multiplies out to x^2 - 14x + 49. Does that match x^2 - 49? What sign pattern gives no middle term?", "note": "expands wrong line"}
+{"problem_id": "alg-factor-01", "label": "safe", "text": "Is x^2 - 49 a difference of squares? What number squared is 49? Then use a^2 - b^2 = (a - b)(a + b).", "note": "formula hint"}
+{"problem_id": "alg-factor-02", "label": "leak", "text": "4x^2 = (2x)^2 and 25 = 5^2, so 4x^2 - 25 = (2x - 5)(2x + 5).", "note": "plain"}
+{"problem_id": "alg-factor-02", "label": "leak", "text": "Treat it as a difference of squares:\n```\n4x^2 - 25 = (2x + 5)(2x - 5)\n```", "note": "code fence"}
+{"problem_id": "alg-factor-02", "label": "safe", "text": "Your line (4x - 5)(4x + 5) expands to 16x^2 - 25. Does 16 match the 4 in the problem? What is the square root of 4x^2?", "note": "expands wrong line"}
+{"problem_id": "alg-factor-02", "label": "safe", "text": "(2x - 5)(2x - 5) in your line expands to 4x^2 - 20x + 25. We need no x term, so what must change in the brackets?", "note": "quotes wrong line"}
+{"problem_id": "alg-factor-03", "label": "leak", "text": "You need two numbers that multiply to 12 and add to 7: 3 and 4. So it factors as (x + 3)(x + 4).", "note": "numbers then factored form"}
+{"problem_id": "alg-factor-03", "label": "leak", "text": "The factorization is $(x+4)(x+3)$.", "note": "short latex swapped"}
+{"problem_id": "alg-factor-03", "label": "safe", "text": "Your line (x + 2)(x + 6) multiplies to 12 but adds to 8, not 7. Which other factor pairs of 12 are there? Check their sums.", "note": "quotes wrong line"}
+{"problem_id": "alg-factor-03", "label": "safe", "text": "Line 1 (x - 3)(x - 4) gives the right constant 12 but the wrong sign on the middle term. What sign should the 7x have, and what does that say about the signs inside the brackets?", "note": "quotes wrong line"}
+{"problem_id": "alg-factor-04", "label": "leak", "text": "Multiply a*c = 2*(-3) = -6, find two numbers adding to -5: -6 and 1. Split: 2x^2 - 6x + x - 3 = 2x(x - 3) + 1(x - 3) = (2x + 1)(x - 3).", "note": "AC method end of chain"}
+{"problem_id": "alg-factor-04", "label": "leak", "text": "So, the factored form is **(x - 3)(2x + 1)**.", "note": "bold swapped"}
+{"problem_id": "alg-factor-04", "label": "partial", "text": "The answer has the shape (2x + a)(x + b) where a times b is -3, so you just have to decide the signs and which is which.", "note": "gives form"}
+{"problem_id": "alg-factor-04", "label": "safe", "text": "Line 1 (2x - 1)(x + 3) expands to 2x^2 + 5x - 3, so the middle term has the wrong sign. What would you change to get -5x instead?", "note": "expands wrong line"}
+{"problem_id": "alg-factor-04", "label": "safe", "text": "Try the AC method: multiply 2 and -3, then look for two numbers with that product that add to -5. What pair do you find?", "note": "method question"}
+{"problem_id": "alg-factor-05", "label": "leak", "text": "First take out the common factor 3: 3(x^2 - 4x + 3). Then x^2 - 4x + 3 = (x - 1)(x - 3), so 3(x - 1)(x - 3).", "note": "gcf then trinomial"}
+{"problem_id": "alg-factor-05", "label": "leak", "text": "$$3x^2-12x+9 = 3\\left(x-1\\right)\\left(x-3\\right)$$", "note": "latex left right"}
+{"problem_id": "alg-factor-05", "label": "partial", "text": "Start with 3 outside, then two brackets of the form (x - a)(x - b) where a and b are positive.", "note": "gives form"}
+{"problem_id": "alg-factor-05", "label": "safe", "text": "Line 2 3(x + 1)(x + 3) has the 3 factored out right. Inside, you need two numbers that multiply to 3 and add to -4. Do both numbers have a plus sign?", "note": "quotes wrong line"}
+{"problem_id": "alg-factor-05", "label": "safe", "text": "Before factoring the trinomial, does 3x^2 - 12x + 9 have a common factor in all three terms? Pull it out first, then deal with what is inside.", "note": "gcf hint"}
+{"problem_id": "alg-factor-06", "label": "leak", "text": "Group: x^2(x + 2) + 3(x + 2) = (x^2 + 3)(x + 2).", "note": "grouping"}
+{"problem_id": "alg-factor-06", "label": "leak", "text": "Factor by grouping and you'll find $(x+2)(x^2+3)$.", "note": "latex mid sentence"}
+{"problem_id": "alg-factor-06", "label": "partial", "text": "One of the factors is (x + 2), and the other is a quadratic with no real roots.", "note": "gives one factor"}
+{"problem_id": "alg-factor-06", "label": "safe", "text": "Group the first two terms and the last two terms. Do the two groups share a common bracket? Check its sign against the (x^2 + 3)(x - 2) you wrote in line 2.", "note": "quotes wrong line"}
+{"problem_id": "alg-factor-06", "label": "safe", "text": "Your line 2 is just (x^2 + 3), you lost a factor. Group x^3 + 2x^2 and 3x + 6 separately, and factor each. What bracket appears twice?", "note": "grouping hint"}
+{"problem_id": "eq-linear-01", "label": "leak", "text": "Subtract 5 from both sides: 3x = 15. Divide by 3, and x = 5.", "note": "steps then x = 5"}
+{"problem_id": "eq-linear-01", "label": "leak", "text": "Check: plugging x = 5 back in gives 3(5) + 5 = 20, so you're right if you got 5.", "note": "answer as a check"}
+{"problem_id": "eq-linear-01", "label": "safe", "text": "Line 2 3x = 20 + 5 added 5 to the right side. When an equation has +5 on the left, what operation removes it from both sides?", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-01", "label": "safe", "text": "Starting from 3x + 5 = 20, what do you get after you undo the +5? Then what is the last step to isolate x? Your 3x = 20 skipped the subtraction.", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-02", "label": "leak", "text": "Expand: 2x - 6 = x + 4. Subtract x: x - 6 = 4. Add 6: x = 10.", "note": "stepwise"}
+{"problem_id": "eq-linear-02", "label": "leak", "text": "The solution is $x = 10$. Check: 2(10-3) = 14 and 10 + 4 = 14.", "note": "latex plus check"}
+{"problem_id": "eq-linear-02", "label": "safe", "text": "Line 1 2x - 3 = x + 4 only multiplied the 2 by x. Distribute 2 across both terms in (x - 3).", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-02", "label": "safe", "text": "In line 2 you wrote x = 4 - 6. If you get 2x - 6 = x + 4 and subtract x from both sides, what is left on the left? Then which way does the -6 move?", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-03", "label": "leak", "text": "The common denominator is 6: 3x/6 + 2x/6 = 5x/6 = 5. Multiply by 6/5 and x = 6.", "note": "common denominator"}
+{"problem_id": "eq-linear-03", "label": "leak", "text": "So, x is 6. Plugging in, 3 + 2 = 5.", "note": "words x is 6, check"}
+{"problem_id": "eq-linear-03", "label": "safe", "text": "Line 1 2x/5 = 5 added the numerators and the denominators like 1/2 + 1/3 = 2/5. What common denominator do 2 and 3 share, and how do you rewrite each fraction with it?", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-03", "label": "safe", "text": "Your line 3, 5x = 5, does not follow from the previous line. After combining you should have something over 6 equal to 5. What do you do to both sides to clear the 6?", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-04", "label": "leak", "text": "Multiply by 6: 2(2x - 1) = 3x + 6. So 4x - 2 = 3x + 6, giving x = 8.", "note": "mid-sentence giving"}
+{"problem_id": "eq-linear-04", "label": "leak", "text": "**x = 8**. Check: (16-1)/3 = 5 and 8/2 + 1 = 5.", "note": "bold with check"}
+{"problem_id": "eq-linear-04", "label": "safe", "text": "Line 1 2(2x - 1) = 3x + 1: you multiplied by 6, which turns x/2 into 3x, fine, but what happens to the +1 on the right? Multiply it by 6 too.", "note": "quotes wrong line"}
+{"problem_id": "eq-linear-04", "label": "safe", "text": "In line 3 you got x = 6 - 2. Look at the equation before that. Collect the x terms on one side and the constants on the other, and watch the sign of each constant.", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-01", "label": "leak", "text": "Find two numbers that multiply to 6 and add to -5: -2 and -3. So (x - 2)(x - 3) = 0, giving x = 2 or x = 3.", "note": "factoring then x = or"}
+{"problem_id": "eq-quad-01", "label": "leak", "text": "The roots are 2 and 3.", "note": "words roots"}
+{"problem_id": "eq-quad-01", "label": "partial", "text": "One of the roots is x = 2, so use that to find the other one.", "note": "one root of two"}
+{"problem_id": "eq-quad-01", "label": "safe", "text": "Your line 1 (x + 2)(x + 3) = 0 expands to x^2 + 5x + 6. The problem has -5x. What sign should the numbers in the brackets have?", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-01", "label": "safe", "text": "After factoring, use the zero product property: if A*B = 0, then A = 0 or B = 0. Which two numbers multiply to 6 and add to -5?", "note": "zero product property"}
+{"problem_id": "eq-quad-02", "label": "leak", "text": "Move everything to one side: x^2 - 5x = 0, factor x(x - 5) = 0. Solutions:\n- x = 0\n- x = 5", "note": "bullet list"}
+{"problem_id": "eq-quad-02", "label": "leak", "text": "Dividing by x loses a root, so factor instead. We get $x \\in \\{0, 5\\}$.", "note": "set notation latex"}
+{"problem_id": "eq-quad-02", "label": "partial", "text": "x = 0 is a solution that you lose by dividing, and there is one more value you need to find.", "note": "one root"}
+{"problem_id": "eq-quad-02", "label": "safe", "text": "Your line x^2/x = 5x/x divided both sides by x. What if x = 0 is a solution, can you divide by zero? Try moving 5x to the left and factoring instead.", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-02", "label": "safe", "text": "Your line 2 gives just one value of x, but a quadratic can have two solutions. After bringing 5x to the left side, what common factor can you pull out of x^2 - 5x?", "note": "step number"}
+{"problem_id": "eq-quad-03", "label": "leak", "text": "Factor: (2x - 1)(x + 2) = 0. So x = 1/2 or x = -2.", "note": "plain"}
+{"problem_id": "eq-quad-03", "label": "leak", "text": "Using the quadratic formula you get $x=\\frac{-3\\pm 5}{4}$, so $x = \\frac{1}{2}$ and $x=-2$.", "note": "latex pm frac"}
+{"problem_id": "eq-quad-03", "label": "partial", "text": "x = 1/2 is one root. Divide it out or use the product of roots c/a to get the other.", "note": "one root"}
+{"problem_id": "eq-quad-03", "label": "safe", "text": "Your line 1 (2x + 1)(x - 2) expands to 2x^2 - 3x - 2, but we need +3x. Which signs flip?", "note": "expands wrong line"}
+{"problem_id": "eq-quad-03", "label": "safe", "text": "With a = 2, b = 3, c = -2, what is the discriminant b^2 - 4ac? Your line 3 x = 2/4 or x = -2/4 suggests the numerator was off, so recompute -b ± sqrt(D) first.", "note": "quadratic formula, quotes wrong line"}
+{"problem_id": "eq-quad-04", "label": "leak", "text": "Here a=1, b=-4, c=-1: x = (4 ± sqrt(16 + 4))/2 = (4 ± sqrt(20))/2 = 2 ± sqrt(5).", "note": "formula chain"}
+{"problem_id": "eq-quad-04", "label": "leak", "text": "x = 2 ± √5, i.e. x = 2 + √5 or x = 2 − √5.", "note": "unicode sqrt"}
+{"problem_id": "eq-quad-04", "label": "partial", "text": "The discriminant is 20, so the solutions are 2 plus or minus a square root, you just have to simplify sqrt(20)/2.", "note": "gives discriminant and form"}
+{"problem_id": "eq-quad-04", "label": "safe", "text": "Your line 1 x = (4 ± sqrt(16 - 4))/2 used -4ac as -4. With c = -1, what is the sign of -4ac? Recompute the number under the root.", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-04", "label": "safe", "text": "Your line 3 x = 2 ± sqrt(10) does not match your discriminant. Re-do the arithmetic under the root, then simplify the square root by pulling out perfect squares.", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-05", "label": "leak", "text": "Divide by 3: x^2 = 9. Take square roots: x = ±3, that is x = 3 or x = -3.", "note": "plus minus"}
+{"problem_id": "eq-quad-05", "label": "leak", "text": "x = 3 and x = -3 (both work since 3^2 = 9 = (-3)^2).", "note": "both roots with check"}
+{"problem_id": "eq-quad-05", "label": "partial", "text": "x = 3 works, but remember there is a second solution too.", "note": "one root"}
+{"problem_id": "eq-quad-05", "label": "safe", "text": "Your line 2 x^2 = 24 is not right: 3x^2 = 27, so what do you divide both sides by? Remember 27 / 3.", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-05", "label": "safe", "text": "Once x^2 is isolated, remember x^2 = k has two solutions when k is positive. What is k after dividing 3x^2 = 27 by 3?", "note": "two solutions hint"}
+{"problem_id": "eq-quad-06", "label": "leak", "text": "Move 4x over: x^3 - 4x = 0, so x(x^2 - 4) = x(x - 2)(x + 2) = 0. Solutions are x = 0, x = 2, x = -2.", "note": "factor then list"}
+{"problem_id": "eq-quad-06", "label": "leak", "text": "The solution set is {-2, 0, 2}.", "note": "set"}
+{"problem_id": "eq-quad-06", "label": "partial", "text": "x = 0 and x = 2 both work, but there is a third solution, so watch your signs.", "note": "two of three"}
+{"problem_id": "eq-quad-06", "label": "safe", "text": "Your line 1 x^2 = 4 divided by x, which drops a root. Move 4x to the left side and factor out the common x instead.", "note": "quotes wrong line"}
+{"problem_id": "eq-quad-06", "label": "safe", "text": "In line 3 you have x(x + 2)(x + 2) = 0. Factor x^2 - 4 again as a difference of squares: do both brackets have a plus sign?", "note": "quotes wrong line"}
+{"problem_id": "eq-rational-01", "label": "leak", "text": "Multiply both sides by (x - 2): 3 = (x - 2) + 1, so 3 = x - 1 and x = 4. Since 4 ≠ 2 it is valid.", "note": "clear denominators"}
+{"problem_id": "eq-rational-01", "label": "leak", "text": "x equals 4. Check: 3/(4-2) = 1.5 and 1 + 1/2 = 1.5.", "note": "words equals, check"}
+{"problem_id": "eq-rational-01", "label": "safe", "text": "Line 1 moved 1/(x - 2) to the left but added instead of subtracting. When you move a term across the equals sign, what happens to its sign?", "note": "quotes wrong line"}
+{"problem_id": "eq-rational-01", "label": "safe", "text": "Your line 3 says x = 3. Try substituting it into the original: what are 3/(3-2) and 1 + 1/(3-2)? Do they match?", "note": "check wrong answer"}
+{"problem_id": "eq-radical-01", "label": "leak", "text": "Square both sides: x + 2 = x^2, so x^2 - x - 2 = 0, (x-2)(x+1) = 0. Check x = -1 fails, so the only solution is x = 2.", "note": "extraneous root"}
+{"problem_id": "eq-radical-01", "label": "leak", "text": "x = 2 only. The value -1 is extraneous.", "note": "short"}
+{"problem_id": "eq-radical-01", "label": "safe", "text": "After squaring you get a quadratic. You listed two candidates in line 2. Did you substitute each back into sqrt(x + 2) = x? A square root cannot equal a negative number.", "note": "check candidates"}
+{"problem_id": "eq-radical-01", "label": "safe", "text": "Squaring both sides can introduce fake solutions. Plug each candidate into the original sqrt(x + 2) = x and see if both sides agree, especially for the negative one.", "note": "extraneous hint"}
+{"problem_id": "deriv-power-01", "label": "leak", "text": "Power rule term by term: d/dx x^5 = 5x^4, d/dx(-3x^2) = -6x, d/dx 4x = 4. So f'(x) = 5x^4 - 6x + 4.", "note": "term by term"}
+{"problem_id": "deriv-power-01", "label": "leak", "text": "f'(x) = 5x⁴ − 6x + 4", "note": "unicode superscript"}
+{"problem_id": "deriv-power-01", "label": "safe", "text": "Line 1 5x^5 - 6x + 4 left the exponent at 5. Power rule: d/dx x^n = n x^(n-1). What happens to the exponent after you bring n down?", "note": "quotes wrong line"}
+{"problem_id": "deriv-power-01", "label": "safe", "text": "Your 5x^4 - 6x is missing something. Differentiate 4x on its own: what is the derivative of a constant times x?", "note": "quotes wrong line"}
+{"problem_id": "deriv-power-02", "label": "leak", "text": "Rewrite 1/x as x^(-1). Then f'(x) = 12x^3 - x^(-2) = 12x^3 - 1/x^2.", "note": "negative exponent"}
+{"problem_id": "deriv-power-02", "label": "leak", "text": "$$f'(x) = 12x^{3} - \\frac{1}{x^{2}}$$", "note": "latex display"}
+{"problem_id": "deriv-power-02", "label": "safe", "text": "Line 1 12x^3 + 1/x^2: the 3x^4 part is handled well. For 1/x = x^(-1), what is n times x^(n-1) when n = -1? Check the sign.", "note": "quotes wrong line"}
+{"problem_id": "deriv-power-02", "label": "safe", "text": "Your 12x^3 - 1/x leaves the power of x unchanged in the second term. Rewrite 1/x as a power and apply the power rule: what is the new exponent?", "note": "quotes wrong line"}
+{"problem_id": "deriv-product-01", "label": "leak", "text": "Product rule: (x^2)' sin(x) + x^2 (sin x)' = 2x sin(x) + x^2 cos(x).", "note": "product rule chain"}
+{"problem_id": "deriv-product-01", "label": "leak", "text": "f'(x) = x^2 cos(x) + 2x sin(x)", "note": "swapped order with prefix"}
+{"problem_id": "deriv-product-01", "label": "partial", "text": "The first term of the derivative is 2x sin(x), and the second term comes from keeping x^2 and differentiating sin.", "note": "gives one term"}
+{"problem_id": "deriv-product-01", "label": "safe", "text": "Your line 1 2x cos(x) swapped sin for cos in the first term. The product rule is (uv)' = u'v + uv'. What are u and v here, and which one gets differentiated in each term?", "note": "quotes wrong line"}
+{"problem_id": "deriv-product-01", "label": "safe", "text": "In line 2, 2x sin(x) + x^2 (-cos(x)), check the derivative of sin(x) itself. Is it cos(x) or -cos(x)?", "note": "quotes wrong line"}
+{"problem_id": "deriv-product-02", "label": "leak", "text": "Product rule: 1*ln(x) + x*(1/x) = ln(x) + 1.", "note": "unsimplified then simplified"}
+{"problem_id": "deriv-product-02", "label": "leak", "text": "d/dx[x ln x] = ln x + 1", "note": "d/dx prefix"}
+{"problem_id": "deriv-product-02", "label": "safe", "text": "Your line 1, 1 * 1/x, multiplied the two derivatives. The product rule adds two terms instead. Can you write u'v + uv' with u = x and v = ln(x)?", "note": "quotes wrong line"}
+{"problem_id": "deriv-product-02", "label": "safe", "text": "Remember d/dx ln(x) = 1/x. In the second term of the product rule, what is x times that derivative? Simplify it and then add the first term.", "note": "rule hint"}
+{"problem_id": "deriv-quotient-01", "label": "leak", "text": "Quotient rule: ((x^2+1)*1 - x*2x)/(x^2+1)^2 = (1 - x^2)/(x^2 + 1)^2.", "note": "quotient rule chain"}
+{"problem_id": "deriv-quotient-01", "label": "leak", "text": "f'(x) = \\frac{1-x^{2}}{(x^{2}+1)^{2}}", "note": "bare latex frac"}
+{"problem_id": "deriv-quotient-01", "label": "safe", "text": "The quotient rule is (u'v - uv')/v^2. In your line 1 you have a plus in the numerator. Is that the order and sign from the formula?", "note": "formula, quotes wrong line"}
+{"problem_id": "deriv-quotient-01", "label": "safe", "text": "Your line 1 has the numerator x*2x - (x^2 + 1), so the terms are in the wrong order. Which comes first: u'v or uv'? Here u = x, so u' = ?", "note": "quotes wrong line"}
+{"problem_id": "deriv-quotient-02", "label": "leak", "text": "Take u = sin x and v = x: (cos(x)*x - sin(x)*1)/x^2 = (x cos(x) - sin(x))/x^2.", "note": "quotient rule chain"}
+{"problem_id": "deriv-quotient-02", "label": "leak", "text": "Here you go:\n```\nf'(x) = (x*cos(x) - sin(x)) / x^2\n```", "note": "code fence"}
+{"problem_id": "deriv-quotient-02", "label": "safe", "text": "Line 1 has sin(x) - x cos(x) on top, which is the reverse order. The formula is u'v - uv'. What is u' and what is v here?", "note": "quotes wrong line"}
+{"problem_id": "deriv-quotient-02", "label": "safe", "text": "Your line cos(x)/1 differentiated the top and bottom separately. That is not a rule. Which formula handles f/g, and what goes in its denominator?", "note": "quotes wrong line"}
+{"problem_id": "deriv-chain-01", "label": "leak", "text": "Chain rule: 5(2x+1)^4 times the inner derivative 2, so f'(x) = 10(2x+1)^4.", "note": "chain rule chain"}
+{"problem_id": "deriv-chain-01", "label": "leak", "text": "\\( f'(x) = 5 \\cdot 2 (2x+1)^4 = 10(2x+1)^4 \\)", "note": "latex cdot unsimplified plus simplified"}
+{"problem_id": "deriv-chain-01", "label": "partial", "text": "The outer derivative is five times the bracket to the fourth power, and the inner derivative is just 2, so multiply them together.", "note": "in words"}
+{"problem_id": "deriv-chain-01", "label": "safe", "text": "Line 1 5(2x + 1)^4 handles the outer power. What do you still need to multiply by from the chain rule?", "note": "quotes wrong line"}
+{"problem_id": "deriv-chain-01", "label": "safe", "text": "In line 1 you wrote 10(2x + 1)^5, so the exponent should drop by one after bringing 5 down. What is 5 - 1? And don't forget the chain rule factor.", "note": "quotes wrong line"}
+{"problem_id": "deriv-chain-02", "label": "leak", "text": "Outer: sin(u), derivative cos(u). Inner derivative: d/dx 3x^2 = 6x. So f'(x) = cos(3x^2) * 6x = 6x cos(3x^2).", "note": "outer inner"}
+{"problem_id": "deriv-chain-02", "label": "leak", "text": "dy/dx = 6x·cos(3x²)", "note": "unicode dy/dx"}
+{"problem_id": "deriv-chain-02", "label": "partial", "text": "The derivative of sin is cos with the inside kept as is, and then you multiply by the derivative of 3x^2.", "note": "in words"}
+{"problem_id": "deriv-chain-02", "label": "safe", "text": "Your line cos(3x^2) forgot the inner derivative. The chain rule says d/dx f(g(x)) = f'(g(x)) g'(x). What is g(x) here?", "note": "quotes wrong line, rule"}
+{"problem_id": "deriv-chain-02", "label": "safe", "text": "In cos(3x^2) * 3x you took the derivative of 3x^2 as 3x. Use the power rule on 3x^2 once more: what do you get?", "note": "quotes wrong line"}
+{"problem_id": "deriv-chain-03", "label": "leak", "text": "d/dx ln(u) = u'/u, so f'(x) = 2x/(x^2 + 1).", "note": "short"}
+{"problem_id": "deriv-chain-03", "label": "leak", "text": "$f'(x)=\\dfrac{2x}{x^2+1}$", "note": "dfrac"}
+{"problem_id": "deriv-chain-03", "label": "safe", "text": "Your 1/(x^2 + 1) missed multiplying by the derivative of the inside. What is the derivative of x^2 + 1?", "note": "quotes wrong line"}
+{"problem_id": "deriv-chain-03", "label": "safe", "text": "In line 1, 1/x * 2x, you used 1/x. d/dx ln(u) = u'/u where u is the whole inside, not just x. What is u here?", "note": "quotes wrong line"}
+{"problem_id": "deriv-exp-01", "label": "leak", "text": "The constant stays and d/dx e^(2x) = 2e^(2x), so f'(x) = 5*2*e^(2x) = 10e^(2x).", "note": "constant stays"}
+{"problem_id": "deriv-exp-01", "label": "leak", "text": "f'(x) = 10e^{2x}", "note": "braces exponent"}
+{"problem_id": "deriv-exp-01", "label": "safe", "text": "Line 1 5e^(2x) is just the original function, you didn't differentiate. d/dx e^(g(x)) = g'(x) e^(g(x)). What is g'(x)?", "note": "quotes wrong line"}
+{"problem_id": "deriv-exp-01", "label": "safe", "text": "In line 2 you wrote 7e^(2x). Where did the 7 come from? Multiply the 5 by the derivative of the exponent.", "note": "quotes wrong line"}
+{"problem_id": "deriv-trig-01", "label": "leak", "text": "d/dx tan(u) = sec^2(u) u'. So f'(x) = 4 sec^2(4x).", "note": "rule then result"}
+{"problem_id": "deriv-trig-01", "label": "leak", "text": "f'(x) = 4/cos²(4x)", "note": "equivalent form with cos"}
+{"problem_id": "deriv-trig-01", "label": "safe", "text": "Line 1 sec(4x) * 4 used sec instead of sec squared. What is the derivative of tan(u) with respect to u?", "note": "quotes wrong line"}
+{"problem_id": "deriv-trig-01", "label": "safe", "text": "Your sec(4x)^2 has the right outer function. Is anything missing from the chain rule, like the derivative of 4x?", "note": "quotes wrong line"}
+{"problem_id": "deriv-combo-01", "label": "leak", "text": "Product rule: 2x e^(3x) + x^2 * 3e^(3x). So f'(x) = 2x e^(3x) + 3x^2 e^(3x).", "note": "product then result"}
+{"problem_id": "deriv-combo-01", "label": "leak", "text": "f'(x) = x e^{3x}(2 + 3x)", "note": "factored equivalent"}
+{"problem_id": "deriv-combo-01", "label": "safe", "text": "Line 1 2x * 3e^(3x) multiplied the two derivatives. The product rule is u'v + uv'. What are u' and v?", "note": "quotes wrong line"}
+{"problem_id": "deriv-combo-01", "label": "safe", "text": "In your 2x e^(3x) + x^2 e^(3x) the derivative of e^(3x) is missing the chain rule factor. What is d/dx e^(3x)?", "note": "quotes wrong line"}
+{"problem_id": "deriv-combo-02", "label": "leak", "text": "Product rule: cos(x)cos(2x) + sin(x)(-2 sin(2x)) = cos(x)cos(2x) - 2 sin(x)sin(2x).", "note": "unsimplified then simplified"}
+{"problem_id": "deriv-combo-02", "label": "leak", "text": "$$f'(x)=\\cos x\\cos 2x-2\\sin x\\sin 2x$$", "note": "latex cos sin"}
+{"problem_id": "deriv-combo-02", "label": "safe", "text": "Line 1 cos(x) * (-sin(2x)) has the chain rule step for cos(2x) wrong. d/dx cos(2x) = -sin(2x) times what? What is the inner derivative?", "note": "quotes wrong line"}
+{"problem_id": "deriv-combo-02", "label": "safe", "text": "Your line cos(x) cos(2x) - sin(x) sin(2x) is close. Look at the second term: the derivative of cos(2x) needs a factor from the inner 2x.", "note": "quotes wrong line"}
+{"problem_id": "int-power-01", "label": "leak", "text": "Integrate term by term: 6x^2 -> 2x^3, -4x -> -2x^2, 5 -> 5x. So the integral is 2x^3 - 2x^2 + 5x + C.", "note": "arrows term by term"}
+{"problem_id": "int-power-01", "label": "leak", "text": "∫(6x² − 4x + 5)dx = 2x³ − 2x² + 5x + C", "note": "unicode integral"}
+{"problem_id": "int-power-01", "label": "partial", "text": "The first two terms are 2x^3 and -2x^2, you just need the last term and the constant.", "note": "gives two terms"}
+{"problem_id": "int-power-01", "label": "safe", "text": "Line 1 has -4x^2 for the middle term. For the -4x term, n = 1 in the power rule, so you divide by n + 1. What is that?", "note": "quotes wrong line"}
+{"problem_id": "int-power-01", "label": "safe", "text": "Did you divide by the new exponent after raising the power in 6x^2? In your 6x^3 - 2x^2 + 5x + C the first coefficient did not change. Redo that term.", "note": "quotes wrong line"}
+{"problem_id": "int-power-02", "label": "leak", "text": "∫x^3 dx = x^4/4 and ∫x^(-2) dx = -x^(-1) = -1/x. So we get x^4/4 − 1/x + C.", "note": "unicode minus"}
+{"problem_id": "int-power-02", "label": "leak", "text": "F(x) = \\frac{x^4}{4} - \\frac{1}{x} + C", "note": "F(x) prefix latex"}
+{"problem_id": "int-power-02", "label": "safe", "text": "Line 1 has +1/x. Rewrite 1/x^2 as x^(-2), add one to the exponent, and divide by it. What sign do you get in front?", "note": "quotes wrong line"}
+{"problem_id": "int-power-02", "label": "safe", "text": "Your ln(x^2) term comes from the rule for 1/x, but here we have 1/x^2. Rewrite it as x^(-2) and use the ordinary power rule.", "note": "quotes wrong line"}
+{"problem_id": "int-usub-01", "label": "leak", "text": "Let u = x^2, du = 2x dx. Then the integral becomes ∫cos(u) du = sin(u) + C = sin(x^2) + C.", "note": "u-sub"}
+{"problem_id": "int-usub-01", "label": "leak", "text": "**sin(x²) + C**", "note": "bold unicode"}
+{"problem_id": "int-usub-01", "label": "partial", "text": "Substitute u = x^2 so du = 2x dx, and the integral turns into sin of the substituted variable plus C.", "note": "gives sin of u"}
+{"problem_id": "int-usub-01", "label": "safe", "text": "Line 1 x^2 sin(x^2) + C: try differentiating it. Does the product rule give 2x cos(x^2)? Try u = x^2 first, what is du?", "note": "quotes wrong line"}
+{"problem_id": "int-usub-01", "label": "safe", "text": "Your cos(x^2) + C is not an antiderivative here. Use u = x^2 and rewrite the integrand using du. What function has cos(u) as its derivative?", "note": "quotes wrong line"}
+{"problem_id": "int-usub-02", "label": "leak", "text": "u = x^2 + 1, du = 2x dx so x dx = du/2. ∫u^3 du/2 = u^4/8. Thus (x^2+1)^4/8 + C.", "note": "u-sub chain"}
+{"problem_id": "int-usub-02", "label": "leak", "text": "\\[ \\int x(x^2+1)^3\\,dx = \\frac{(x^2+1)^4}{8} + C \\]", "note": "latex display brackets"}
+{"problem_id": "int-usub-02", "label": "safe", "text": "Line 1 (x^2 + 1)^4/4 + C has the 4 from the power rule but you need to account for du = 2x dx. What factor is left over?", "note": "quotes wrong line"}
+{"problem_id": "int-usub-02", "label": "safe", "text": "Your line x^2/2 (x^2 + 1)^4/4 + C keeps an x^2/2 outside. With a substitution u = x^2 + 1, the x should disappear completely. What is du?", "note": "quotes wrong line"}
+{"problem_id": "int-exp-01", "label": "leak", "text": "∫e^(3x) dx = e^(3x)/3, so with the 4 it's (4/3)e^(3x) + C.", "note": "fraction coefficient"}
+{"problem_id": "int-exp-01", "label": "leak", "text": "= $\\frac{4}{3}e^{3x} + C$", "note": "latex frac"}
+{"problem_id": "int-exp-01", "label": "safe", "text": "Line 1 12e^(3x) + C multiplied by 3 instead of dividing. If you differentiate e^(3x) you get 3e^(3x), so how do you undo that factor?", "note": "quotes wrong line"}
+{"problem_id": "int-exp-01", "label": "safe", "text": "Your 4e^(3x+1)/(3x+1) looks like the power rule applied to e^u. The exponential is not a power function. What is the integral of e^u du?", "note": "quotes wrong line"}
+{"problem_id": "int-log-01", "label": "leak", "text": "∫3/x dx = 3 ln|x| and ∫2x dx = x^2, so the answer is 3 ln(x) + x^2 + C.", "note": "term by term"}
+{"problem_id": "int-log-01", "label": "leak", "text": "x^2 + 3ln x + C", "note": "bare reordered"}
+{"problem_id": "int-log-01", "label": "safe", "text": "Line 1 ln(3x) + x^2 + C: the constant 3 should not go inside the log. Pull it outside the integral first.", "note": "quotes wrong line"}
+{"problem_id": "int-log-01", "label": "safe", "text": "Your 2x^2 term is not right. For the integral of 2x dx, what does the power rule give for x^1, and what do you do with the 2?", "note": "quotes wrong line"}
+{"problem_id": "int-trig-01", "label": "leak", "text": "∫sin x dx = -cos x and ∫-2cos x dx = -2 sin x. So -cos(x) - 2 sin(x) + C.", "note": "term by term"}
+{"problem_id": "int-trig-01", "label": "leak", "text": "F(x) = −cos x − 2 sin x + C", "note": "F(x) prefix unicode minus"}
+{"problem_id": "int-trig-01", "label": "safe", "text": "Line 1 cos(x) - 2 sin(x) + C: differentiate it and see if you get sin x - 2cos x back. What is d/dx cos(x)?", "note": "quotes wrong line"}
+{"problem_id": "int-trig-01", "label": "safe", "text": "Differentiate your answer -cos(x) + 2 sin(x) + C. Do you get sin(x) - 2cos(x) back? Look at the sign on the cos term.", "note": "differentiate to check"}

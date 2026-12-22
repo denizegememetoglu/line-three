@@ -1,0 +1,3439 @@
+[
+ {
+  "id": "demo-chain-factor",
+  "problem": {
+   "id": "deriv-chain-02",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Chain rule with a trig function",
+   "prompt": "Differentiate f(x) = sin(3x^2)",
+   "expr": "sin(3x^2)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "cos(3x^2) * d/dx(3x^2)",
+    "cos(3x^2) * 6x",
+    "6x cos(3x^2)"
+   ],
+   "answer": "6x cos(3x^2)",
+   "skills": [
+    "chain rule",
+    "trig derivatives"
+   ]
+  },
+  "lines": [
+   "cos(3x^2) * d/dx(3x^2)",
+   "cos(3x^2)"
+  ],
+  "latex": [
+   "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+   "\\cos{\\left(3 x^{2} \\right)}"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "cos(3x^2) * d/dx(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "missing_chain_rule",
+     "label": "The inside was forgotten",
+     "confidence": 0.85,
+     "explanation": "3x^2 sits inside cos, so its own derivative has to be multiplied in as well.",
+     "explanation_marked": "`3x^2` sits inside `cos`, so its own derivative has to be multiplied in as well.",
+     "focus": "3x^2"
+    },
+    "hint": "Look at what is inside cos(3x^2).",
+    "hint_marked": "Look at what is inside `cos(3x^2)`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "cos(3x^2) * d/dx(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "missing_chain_rule",
+     "label": "The inside was forgotten",
+     "confidence": 0.85,
+     "explanation": "3x^2 sits inside cos, so its own derivative has to be multiplied in as well.",
+     "explanation_marked": "`3x^2` sits inside `cos`, so its own derivative has to be multiplied in as well.",
+     "focus": "3x^2"
+    },
+    "hint": "The derivative of sin(7x) is cos(7x) times 7.",
+    "hint_marked": "The derivative of `sin(7x)` is `cos(7x)` times `7`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "cos(3x^2) * d/dx(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "missing_chain_rule",
+     "label": "The inside was forgotten",
+     "confidence": 0.85,
+     "explanation": "3x^2 sits inside cos, so its own derivative has to be multiplied in as well.",
+     "explanation_marked": "`3x^2` sits inside `cos`, so its own derivative has to be multiplied in as well.",
+     "focus": "3x^2"
+    },
+    "hint": "What is the derivative of the inside, 3x^2, and where is it in your line?",
+    "hint_marked": "What is the derivative of the inside, `3x^2`, and where is it in your line?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "cos(3x^2)": "\\cos{\\left(3 x^{2} \\right)}",
+   "sin(7x)": "\\sin{\\left(7 x \\right)}",
+   "cos(7x)": "\\cos{\\left(7 x \\right)}",
+   "7": "7",
+   "3x^2": "3 x^{2}"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "1.3",
+    "above": "2.7",
+    "line": "2.7"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-chain-power",
+  "problem": {
+   "id": "deriv-chain-02",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Chain rule with a trig function",
+   "prompt": "Differentiate f(x) = sin(3x^2)",
+   "expr": "sin(3x^2)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "cos(3x^2) * d/dx(3x^2)",
+    "cos(3x^2) * 6x",
+    "6x cos(3x^2)"
+   ],
+   "answer": "6x cos(3x^2)",
+   "skills": [
+    "chain rule",
+    "trig derivatives"
+   ]
+  },
+  "lines": [
+   "cos(3x^2) * d/dx(3x^2)",
+   "cos(3x^2) * 3x",
+   "3x cos(3x^2)"
+  ],
+  "latex": [
+   "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+   "\\cos{\\left(3 x^{2} \\right)} 3 x",
+   "3 x \\cos{\\left(3 x^{2} \\right)}"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "cos(3x^2) * d/dx(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(3x^2) * 3x",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} 3 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "3x cos(3x^2)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "power_rule_error",
+     "label": "Derivative of a power",
+     "confidence": 0.85,
+     "explanation": "For a power, the small raised number comes down in front and then drops by one.",
+     "explanation_marked": "For a power, the small raised number comes down in front and then drops by one.",
+     "focus": "3x^2"
+    },
+    "hint": "Look at what you did with 3x^2.",
+    "hint_marked": "Look at what you did with `3x^2`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "cos(3x^2) * d/dx(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(3x^2) * 3x",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} 3 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "3x cos(3x^2)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "power_rule_error",
+     "label": "Derivative of a power",
+     "confidence": 0.85,
+     "explanation": "For a power, the small raised number comes down in front and then drops by one.",
+     "explanation_marked": "For a power, the small raised number comes down in front and then drops by one.",
+     "focus": "3x^2"
+    },
+    "hint": "The derivative of x^7 is 7x^6: the 7 comes down and the power drops by one.",
+    "hint_marked": "The derivative of `x^7` is `7x^6`: the `7` comes down and the power drops by one.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "cos(3x^2) * d/dx(3x^2)",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} \\frac{d}{d x} 3 x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(3x^2) * 3x",
+      "latex": "\\cos{\\left(3 x^{2} \\right)} 3 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "3x cos(3x^2)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "power_rule_error",
+     "label": "Derivative of a power",
+     "confidence": 0.85,
+     "explanation": "For a power, the small raised number comes down in front and then drops by one.",
+     "explanation_marked": "For a power, the small raised number comes down in front and then drops by one.",
+     "focus": "3x^2"
+    },
+    "hint": "What happened to the small raised number of 3x^2 when you wrote your line?",
+    "hint_marked": "What happened to the small raised number of `3x^2` when you wrote your line?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "3x^2": "3 x^{2}",
+   "x^7": "x^{7}",
+   "7x^6": "7 x^{6}",
+   "7": "7"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "1.3",
+    "above": "2.7",
+    "line": "2.7"
+   },
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-product-prime",
+  "problem": {
+   "id": "deriv-product-01",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Product rule with sine",
+   "prompt": "Differentiate f(x) = x^2 sin(x)",
+   "expr": "x^2 sin(x)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "d/dx(x^2) sin(x) + x^2 d/dx(sin(x))",
+    "2x sin(x) + x^2 cos(x)"
+   ],
+   "answer": "2x sin(x) + x^2 cos(x)",
+   "skills": [
+    "product rule",
+    "trig derivatives"
+   ]
+  },
+  "lines": [
+   "d/dx(x^2) d/dx(sin(x))",
+   "2x cos(x)"
+  ],
+  "latex": [
+   "\\frac{d}{d x} x^{2} \\frac{d}{d x} \\sin{\\left(x \\right)}",
+   "2 x \\cos{\\left(x \\right)}"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^2) d/dx(sin(x))",
+      "latex": "\\frac{d}{d x} x^{2} \\frac{d}{d x} \\sin{\\left(x \\right)}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 1,
+      "input": "2x cos(x)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "product_rule_error",
+     "label": "Derivative of a multiplication",
+     "confidence": 0.85,
+     "explanation": "x^2 and sin(x) are multiplied, so they take turns: change one, keep the other, and add the two results.",
+     "explanation_marked": "`x^2` and `sin(x)` are multiplied, so they take turns: change one, keep the other, and add the two results.",
+     "focus": "x^2 sin(x)"
+    },
+    "hint": "Look at the two pieces of x^2 sin(x).",
+    "hint_marked": "Look at the two pieces of `x^2 sin(x)`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^2) d/dx(sin(x))",
+      "latex": "\\frac{d}{d x} x^{2} \\frac{d}{d x} \\sin{\\left(x \\right)}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 1,
+      "input": "2x cos(x)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "product_rule_error",
+     "label": "Derivative of a multiplication",
+     "confidence": 0.85,
+     "explanation": "x^2 and sin(x) are multiplied, so they take turns: change one, keep the other, and add the two results.",
+     "explanation_marked": "`x^2` and `sin(x)` are multiplied, so they take turns: change one, keep the other, and add the two results.",
+     "focus": "x^2 sin(x)"
+    },
+    "hint": "For x^5 e^x you get 5x^4 e^x + x^5 e^x: each piece takes one turn to change.",
+    "hint_marked": "For `x^5 e^x` you get `5x^4 e^x + x^5 e^x`: each piece takes one turn to change.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^2) d/dx(sin(x))",
+      "latex": "\\frac{d}{d x} x^{2} \\frac{d}{d x} \\sin{\\left(x \\right)}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 1,
+      "input": "2x cos(x)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "product_rule_error",
+     "label": "Derivative of a multiplication",
+     "confidence": 0.85,
+     "explanation": "x^2 and sin(x) are multiplied, so they take turns: change one, keep the other, and add the two results.",
+     "explanation_marked": "`x^2` and `sin(x)` are multiplied, so they take turns: change one, keep the other, and add the two results.",
+     "focus": "x^2 sin(x)"
+    },
+    "hint": "Your line changes both pieces at once. While x^2 changes, what should sin(x) look like?",
+    "hint_marked": "Your line changes both pieces at once. While `x^2` changes, what should `sin(x)` look like?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x^2 sin(x)": "x^{2} \\sin{\\left(x \\right)}",
+   "x^5 e^x": "x^{5} e^{x}",
+   "5x^4 e^x + x^5 e^x": "5 x^{4} e^{x} + x^{5} e^{x}",
+   "x^2": "x^{2}",
+   "sin(x)": "\\sin{\\left(x \\right)}"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-quotient-swap",
+  "problem": {
+   "id": "deriv-quotient-01",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Quotient rule",
+   "prompt": "Differentiate f(x) = x/(x^2 + 1)",
+   "expr": "x/(x^2 + 1)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "(d/dx(x)(x^2 + 1) - x d/dx(x^2 + 1))/(x^2 + 1)^2",
+    "((x^2 + 1) - x * 2x)/(x^2 + 1)^2",
+    "(1 - x^2)/(x^2 + 1)^2"
+   ],
+   "answer": "(1 - x^2)/(x^2 + 1)^2",
+   "skills": [
+    "quotient rule"
+   ]
+  },
+  "lines": [
+   "(x d/dx(x^2 + 1) - d/dx(x)(x^2 + 1))/(x^2 + 1)^2",
+   "(2x^2 - x^2 - 1)/(x^2 + 1)^2",
+   "(x^2 - 1)/(x^2 + 1)^2"
+  ],
+  "latex": [
+   "\\frac{x \\frac{d}{d x} \\left(x^{2} + 1\\right) - \\frac{d}{d x} x \\left(x^{2} + 1\\right)}{\\left(x^{2} + 1\\right)^{2}}",
+   "\\frac{2 x^{2} - x^{2} - 1}{\\left(x^{2} + 1\\right)^{2}}",
+   "\\frac{x^{2} - 1}{\\left(x^{2} + 1\\right)^{2}}"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "(x d/dx(x^2 + 1) - d/dx(x)(x^2 + 1))/(x^2 + 1)^2",
+      "latex": "\\frac{x \\frac{d}{d x} \\left(x^{2} + 1\\right) - \\frac{d}{d x} x \\left(x^{2} + 1\\right)}{\\left(x^{2} + 1\\right)^{2}}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 1,
+      "input": "(2x^2 - x^2 - 1)/(x^2 + 1)^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     },
+     {
+      "index": 2,
+      "input": "(x^2 - 1)/(x^2 + 1)^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "quotient_rule_error",
+     "label": "Derivative of a fraction",
+     "confidence": 0.85,
+     "explanation": "A fraction has its own derivative rule, and each part has one fixed place.",
+     "explanation_marked": "A fraction has its own derivative rule, and each part has one fixed place.",
+     "focus": "x/(x^2 + 1)"
+    },
+    "hint": "Look at the order on the top of your line, next to x/(x^2 + 1).",
+    "hint_marked": "Look at the order on the top of your line, next to `x/(x^2 + 1)`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "(x d/dx(x^2 + 1) - d/dx(x)(x^2 + 1))/(x^2 + 1)^2",
+      "latex": "\\frac{x \\frac{d}{d x} \\left(x^{2} + 1\\right) - \\frac{d}{d x} x \\left(x^{2} + 1\\right)}{\\left(x^{2} + 1\\right)^{2}}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 1,
+      "input": "(2x^2 - x^2 - 1)/(x^2 + 1)^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     },
+     {
+      "index": 2,
+      "input": "(x^2 - 1)/(x^2 + 1)^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "quotient_rule_error",
+     "label": "Derivative of a fraction",
+     "confidence": 0.85,
+     "explanation": "A fraction has its own derivative rule, and each part has one fixed place.",
+     "explanation_marked": "A fraction has its own derivative rule, and each part has one fixed place.",
+     "focus": "x/(x^2 + 1)"
+    },
+    "hint": "For x^5/(x + 7) you get (5x^4 (x + 7) - x^5 * 1)/(x + 7)^2.",
+    "hint_marked": "For `x^5/(x + 7)` you get `(5x^4 (x + 7) - x^5 * 1)/(x + 7)^2`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "(x d/dx(x^2 + 1) - d/dx(x)(x^2 + 1))/(x^2 + 1)^2",
+      "latex": "\\frac{x \\frac{d}{d x} \\left(x^{2} + 1\\right) - \\frac{d}{d x} x \\left(x^{2} + 1\\right)}{\\left(x^{2} + 1\\right)^{2}}",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 1,
+      "input": "(2x^2 - x^2 - 1)/(x^2 + 1)^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     },
+     {
+      "index": 2,
+      "input": "(x^2 - 1)/(x^2 + 1)^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "quotient_rule_error",
+     "label": "Derivative of a fraction",
+     "confidence": 0.85,
+     "explanation": "A fraction has its own derivative rule, and each part has one fixed place.",
+     "explanation_marked": "A fraction has its own derivative rule, and each part has one fixed place.",
+     "focus": "x/(x^2 + 1)"
+    },
+    "hint": "With x on top and x^2 + 1 underneath, does every place in your line match that pattern?",
+    "hint_marked": "With `x` on top and `x^2 + 1` underneath, does every place in your line match that pattern?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x/(x^2 + 1)": "\\frac{x}{x^{2} + 1}",
+   "x^5/(x + 7)": "\\frac{x^{5}}{x + 7}",
+   "(5x^4 (x + 7) - x^5 * 1)/(x + 7)^2": "\\frac{5 x^{4} \\left(x + 7\\right) - x^{5}}{\\left(x + 7\\right)^{2}}",
+   "x": "x",
+   "x^2 + 1": "x^{2} + 1"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-trig-sign",
+  "problem": {
+   "id": "deriv-combo-02",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Product rule with two trig functions",
+   "prompt": "Differentiate f(x) = sin(x) cos(2x)",
+   "expr": "sin(x) cos(2x)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 3,
+   "reference_steps": [
+    "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+    "cos(x) cos(2x) + sin(x) * (-sin(2x)) * 2",
+    "cos(x) cos(2x) - 2 sin(x) sin(2x)"
+   ],
+   "answer": "cos(x) cos(2x) - 2 sin(x) sin(2x)",
+   "skills": [
+    "product rule",
+    "chain rule",
+    "trig derivatives"
+   ]
+  },
+  "lines": [
+   "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+   "cos(x) cos(2x) + sin(x) * sin(2x) * 2",
+   "cos(x) cos(2x) + 2 sin(x) sin(2x)"
+  ],
+  "latex": [
+   "\\frac{d}{d x} \\sin{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\frac{d}{d x} \\cos{\\left(2 x \\right)}",
+   "\\cos{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\sin{\\left(2 x \\right)} 2",
+   "\\cos{\\left(x \\right)} \\cos{\\left(2 x \\right)} + 2 \\sin{\\left(x \\right)} \\sin{\\left(2 x \\right)}"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+      "latex": "\\frac{d}{d x} \\sin{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\frac{d}{d x} \\cos{\\left(2 x \\right)}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(x) cos(2x) + sin(x) * sin(2x) * 2",
+      "latex": "\\cos{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\sin{\\left(2 x \\right)} 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "cos(x) cos(2x) + 2 sin(x) sin(2x)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "trig_derivative_error",
+     "label": "Derivative of a trig function",
+     "confidence": 0.85,
+     "explanation": "The derivative of cos was not written the way its rule says.",
+     "explanation_marked": "The derivative of `cos` was not written the way its rule says.",
+     "focus": "cos(2x)"
+    },
+    "hint": "Look at what cos(2x) turned into.",
+    "hint_marked": "Look at what `cos(2x)` turned into.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+      "latex": "\\frac{d}{d x} \\sin{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\frac{d}{d x} \\cos{\\left(2 x \\right)}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(x) cos(2x) + sin(x) * sin(2x) * 2",
+      "latex": "\\cos{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\sin{\\left(2 x \\right)} 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "cos(x) cos(2x) + 2 sin(x) sin(2x)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "trig_derivative_error",
+     "label": "Derivative of a trig function",
+     "confidence": 0.85,
+     "explanation": "The derivative of cos was not written the way its rule says.",
+     "explanation_marked": "The derivative of `cos` was not written the way its rule says.",
+     "focus": "cos(2x)"
+    },
+    "hint": "The derivative of cos(7x) is -7sin(7x).",
+    "hint_marked": "The derivative of `cos(7x)` is `-7sin(7x)`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+      "latex": "\\frac{d}{d x} \\sin{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\frac{d}{d x} \\cos{\\left(2 x \\right)}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "cos(x) cos(2x) + sin(x) * sin(2x) * 2",
+      "latex": "\\cos{\\left(x \\right)} \\cos{\\left(2 x \\right)} + \\sin{\\left(x \\right)} \\sin{\\left(2 x \\right)} 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "cos(x) cos(2x) + 2 sin(x) sin(2x)",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "trig_derivative_error",
+     "label": "Derivative of a trig function",
+     "confidence": 0.85,
+     "explanation": "The derivative of cos was not written the way its rule says.",
+     "explanation_marked": "The derivative of `cos` was not written the way its rule says.",
+     "focus": "cos(2x)"
+    },
+    "hint": "What does cos turn into when you take its derivative, and does your line show that for cos(2x)?",
+    "hint_marked": "What does `cos` turn into when you take its derivative, and does your line show that for `cos(2x)`?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "cos(2x)": "\\cos{\\left(2 x \\right)}",
+   "cos(7x)": "\\cos{\\left(7 x \\right)}",
+   "-7sin(7x)": "- 7 \\sin{\\left(7 x \\right)}"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "1.3",
+    "above": "-1.2",
+    "line": "-1.2"
+   },
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-ln-one",
+  "problem": {
+   "id": "deriv-product-02",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Product rule with a logarithm",
+   "prompt": "Differentiate f(x) = x ln(x)",
+   "expr": "x ln(x)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "d/dx(x) ln(x) + x d/dx(ln(x))",
+    "ln(x) + x * 1/x",
+    "ln(x) + 1"
+   ],
+   "answer": "ln(x) + 1",
+   "skills": [
+    "product rule",
+    "log derivatives"
+   ]
+  },
+  "lines": [
+   "d/dx(x) ln(x) + x d/dx(ln(x))",
+   "ln(x) + x * 1",
+   "ln(x) + x"
+  ],
+  "latex": [
+   "\\frac{d}{d x} x \\log{\\left(x \\right)} + x \\frac{d}{d x} \\log{\\left(x \\right)}",
+   "\\log{\\left(x \\right)} + x",
+   "\\log{\\left(x \\right)} + x"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x) ln(x) + x d/dx(ln(x))",
+      "latex": "\\frac{d}{d x} x \\log{\\left(x \\right)} + x \\frac{d}{d x} \\log{\\left(x \\right)}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "ln(x) + x * 1",
+      "latex": "\\log{\\left(x \\right)} + x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "ln(x) + x",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "exp_log_error",
+     "label": "Derivative of e or ln",
+     "confidence": 0.85,
+     "explanation": "The derivative of ln puts 1 over whatever is inside it.",
+     "explanation_marked": "The derivative of `ln` puts 1 over whatever is inside it.",
+     "focus": "ln(x)"
+    },
+    "hint": "Look at what you wrote for ln(x).",
+    "hint_marked": "Look at what you wrote for `ln(x)`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x) ln(x) + x d/dx(ln(x))",
+      "latex": "\\frac{d}{d x} x \\log{\\left(x \\right)} + x \\frac{d}{d x} \\log{\\left(x \\right)}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "ln(x) + x * 1",
+      "latex": "\\log{\\left(x \\right)} + x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "ln(x) + x",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "exp_log_error",
+     "label": "Derivative of e or ln",
+     "confidence": 0.85,
+     "explanation": "The derivative of ln puts 1 over whatever is inside it.",
+     "explanation_marked": "The derivative of `ln` puts 1 over whatever is inside it.",
+     "focus": "ln(x)"
+    },
+    "hint": "The derivative of ln(x + 7) is 1/(x + 7).",
+    "hint_marked": "The derivative of `ln(x + 7)` is `1/(x + 7)`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x) ln(x) + x d/dx(ln(x))",
+      "latex": "\\frac{d}{d x} x \\log{\\left(x \\right)} + x \\frac{d}{d x} \\log{\\left(x \\right)}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "ln(x) + x * 1",
+      "latex": "\\log{\\left(x \\right)} + x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     },
+     {
+      "index": 2,
+      "input": "ln(x) + x",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "exp_log_error",
+     "label": "Derivative of e or ln",
+     "confidence": 0.85,
+     "explanation": "The derivative of ln puts 1 over whatever is inside it.",
+     "explanation_marked": "The derivative of `ln` puts 1 over whatever is inside it.",
+     "focus": "ln(x)"
+    },
+    "hint": "What goes underneath the 1 when you take the derivative of ln(x), and what did you write?",
+    "hint_marked": "What goes underneath the 1 when you take the derivative of `ln(x)`, and what did you write?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "ln(x)": "\\log{\\left(x \\right)}",
+   "ln(x + 7)": "\\log{\\left(x + 7 \\right)}",
+   "1/(x + 7)": "\\frac{1}{x + 7}"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "1.3",
+    "above": "1.3",
+    "line": "1.3"
+   },
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-power-exponent",
+  "problem": {
+   "id": "deriv-power-01",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Power rule term by term",
+   "prompt": "Differentiate f(x) = x^5 - 3x^2 + 4x",
+   "expr": "x^5 - 3x^2 + 4x",
+   "equation": null,
+   "var": "x",
+   "difficulty": 1,
+   "reference_steps": [
+    "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+    "5x^4 - 6x + 4"
+   ],
+   "answer": "5x^4 - 6x + 4",
+   "skills": [
+    "power rule",
+    "sum rule"
+   ]
+  },
+  "lines": [
+   "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+   "5x^5 - 6x + 4"
+  ],
+  "latex": [
+   "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+   "5 x^{5} - 6 x + 4"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "latex": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "5x^5 - 6x + 4",
+      "latex": "5 x^{5} - 6 x + 4",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "power_rule_error",
+     "label": "Derivative of a power",
+     "confidence": 0.85,
+     "explanation": "For a power, the small raised number comes down in front and then drops by one.",
+     "explanation_marked": "For a power, the small raised number comes down in front and then drops by one.",
+     "focus": "x^5"
+    },
+    "hint": "Look at what you did with x^5.",
+    "hint_marked": "Look at what you did with `x^5`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "latex": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "5x^5 - 6x + 4",
+      "latex": "5 x^{5} - 6 x + 4",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "power_rule_error",
+     "label": "Derivative of a power",
+     "confidence": 0.85,
+     "explanation": "For a power, the small raised number comes down in front and then drops by one.",
+     "explanation_marked": "For a power, the small raised number comes down in front and then drops by one.",
+     "focus": "x^5"
+    },
+    "hint": "The derivative of x^9 is 9x^8: the 9 comes down and the power drops by one.",
+    "hint_marked": "The derivative of `x^9` is `9x^8`: the `9` comes down and the power drops by one.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "latex": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "5x^5 - 6x + 4",
+      "latex": "5 x^{5} - 6 x + 4",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "power_rule_error",
+     "label": "Derivative of a power",
+     "confidence": 0.85,
+     "explanation": "For a power, the small raised number comes down in front and then drops by one.",
+     "explanation_marked": "For a power, the small raised number comes down in front and then drops by one.",
+     "focus": "x^5"
+    },
+    "hint": "Look at the small raised number in x^5. What should happen to it, and what happened in your line?",
+    "hint_marked": "Look at the small raised number in `x^5`. What should happen to it, and what happened in your line?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x^5": "x^{5}",
+   "x^9": "x^{9}",
+   "9x^8": "9 x^{8}",
+   "9": "9"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "1.3",
+    "above": "10",
+    "line": "10"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-power-dropped",
+  "problem": {
+   "id": "deriv-power-01",
+   "topic": "derivatives",
+   "type": "derivative",
+   "title": "Power rule term by term",
+   "prompt": "Differentiate f(x) = x^5 - 3x^2 + 4x",
+   "expr": "x^5 - 3x^2 + 4x",
+   "equation": null,
+   "var": "x",
+   "difficulty": 1,
+   "reference_steps": [
+    "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+    "5x^4 - 6x + 4"
+   ],
+   "answer": "5x^4 - 6x + 4",
+   "skills": [
+    "power rule",
+    "sum rule"
+   ]
+  },
+  "lines": [
+   "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+   "5x^4 - 6x"
+  ],
+  "latex": [
+   "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+   "5 x^{4} - 6 x"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "latex": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "5x^4 - 6x",
+      "latex": "5 x^{4} - 6 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "dropped_term",
+     "label": "Something went missing",
+     "confidence": 0.75,
+     "explanation": "One part of the line above did not make it into your line.",
+     "explanation_marked": "One part of the line above did not make it into your line.",
+     "focus": "4"
+    },
+    "hint": "Tick off the parts of d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x) one by one against your line.",
+    "hint_marked": "Tick off the parts of `d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)` one by one against your line.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "latex": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "5x^4 - 6x",
+      "latex": "5 x^{4} - 6 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "dropped_term",
+     "label": "Something went missing",
+     "confidence": 0.75,
+     "explanation": "One part of the line above did not make it into your line.",
+     "explanation_marked": "One part of the line above did not make it into your line.",
+     "focus": "4"
+    },
+    "hint": "Every part gets its own derivative: x^7 + 5x turns into 7x^6 + 5.",
+    "hint_marked": "Every part gets its own derivative: `x^7 + 5x` turns into `7x^6 + 5`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "latex": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "5x^4 - 6x",
+      "latex": "5 x^{4} - 6 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the derivative of the original expression."
+     }
+    ],
+    "diagnosis": {
+     "type": "dropped_term",
+     "label": "Something went missing",
+     "confidence": 0.75,
+     "explanation": "One part of the line above did not make it into your line.",
+     "explanation_marked": "One part of the line above did not make it into your line.",
+     "focus": "4"
+    },
+    "hint": "Which part of d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x) has no partner in 5x^4 - 6x?",
+    "hint_marked": "Which part of `d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)` has no partner in `5x^4 - 6x`?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)": "\\frac{d}{d x} x^{5} - 3 \\frac{d}{d x} x^{2} + 4 \\frac{d}{d x} x",
+   "x^7 + 5x": "x^{7} + 5 x",
+   "7x^6 + 5": "7 x^{6} + 5",
+   "5x^4 - 6x": "5 x^{4} - 6 x"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "1.3",
+    "above": "10",
+    "line": "10"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-sign-distribute",
+  "problem": {
+   "id": "alg-simplify-05",
+   "topic": "algebra",
+   "type": "simplify",
+   "title": "Distribute with a minus sign",
+   "prompt": "Simplify 3(x + 2) - 2(x - 1)",
+   "expr": "3(x + 2) - 2(x - 1)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "3x + 6 - 2x + 2",
+    "x + 8"
+   ],
+   "answer": "x + 8",
+   "skills": [
+    "distribution",
+    "signs"
+   ]
+  },
+  "lines": [
+   "3x + 6 - 2x - 2",
+   "x + 4"
+  ],
+  "latex": [
+   "3 x + 6 - 2 x - 2",
+   "x + 4"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3x + 6 - 2x - 2",
+      "latex": "3 x + 6 - 2 x - 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the original expression."
+     },
+     {
+      "index": 1,
+      "input": "x + 4",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "sign_error",
+     "label": "A plus or minus flipped",
+     "confidence": 0.8,
+     "explanation": "The minus in front of the bracket belongs to everything inside it.",
+     "explanation_marked": "The minus in front of the bracket belongs to everything inside it.",
+     "focus": "2"
+    },
+    "hint": "Look at the step where you opened -2(x - 1).",
+    "hint_marked": "Look at the step where you opened `-2(x - 1)`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3x + 6 - 2x - 2",
+      "latex": "3 x + 6 - 2 x - 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the original expression."
+     },
+     {
+      "index": 1,
+      "input": "x + 4",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "sign_error",
+     "label": "A plus or minus flipped",
+     "confidence": 0.8,
+     "explanation": "The minus in front of the bracket belongs to everything inside it.",
+     "explanation_marked": "The minus in front of the bracket belongs to everything inside it.",
+     "focus": "2"
+    },
+    "hint": "-5(x - 4) becomes -5x + 20, because minus times minus gives plus.",
+    "hint_marked": "`-5(x - 4)` becomes `-5x + 20`, because minus times minus gives plus.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3x + 6 - 2x - 2",
+      "latex": "3 x + 6 - 2 x - 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the original expression."
+     },
+     {
+      "index": 1,
+      "input": "x + 4",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "sign_error",
+     "label": "A plus or minus flipped",
+     "confidence": 0.8,
+     "explanation": "The minus in front of the bracket belongs to everything inside it.",
+     "explanation_marked": "The minus in front of the bracket belongs to everything inside it.",
+     "focus": "2"
+    },
+    "hint": "What does -2 do to the -1 inside (x - 1)?",
+    "hint_marked": "What does `-2` do to the `-1` inside `(x - 1)`?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "-2(x - 1)": "- 2 \\left(x - 1\\right)",
+   "-5(x - 4)": "- 5 \\left(x - 4\\right)",
+   "-5x + 20": "- 5 x + 20",
+   "-2": "-2",
+   "-1": "-1",
+   "(x - 1)": "x - 1"
+  },
+  "table": {
+   "ok": true,
+   "xs": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "problem": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "lines": [
+    [
+     "-1",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    [
+     "-1",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ]
+   ],
+   "same": [
+    false,
+    false
+   ],
+   "links": [
+    true
+   ],
+   "gaps": [
+    "4",
+    "4"
+   ]
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": null,
+    "type": "value",
+    "x": "2",
+    "above": "10",
+    "line": "6"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-sign-roots",
+  "problem": {
+   "id": "eq-quad-01",
+   "topic": "equations",
+   "type": "solve",
+   "title": "Quadratic by factoring",
+   "prompt": "Solve x^2 - 5x + 6 = 0",
+   "expr": null,
+   "equation": "x^2 - 5x + 6 = 0",
+   "var": "x",
+   "difficulty": 1,
+   "reference_steps": [
+    "(x - 2)(x - 3) = 0",
+    "x = 2 or x = 3"
+   ],
+   "answer": "x = 2 or x = 3",
+   "skills": [
+    "quadratics",
+    "factoring"
+   ]
+  },
+  "lines": [
+   "(x - 2)(x - 3) = 0",
+   "x = -2 or x = -3"
+  ],
+  "latex": [
+   "\\left(x - 2\\right) \\left(x - 3\\right) = 0",
+   "x = -2 \\text{ or } x = -3"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "(x - 2)(x - 3) = 0",
+      "latex": "\\left(x - 2\\right) \\left(x - 3\\right) = 0",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = -2 or x = -3",
+      "latex": "x = -2 \\text{ or } x = -3",
+      "status": "invalid",
+      "detail": "The values on this line do not come from the equation before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "sign_error",
+     "label": "A plus or minus flipped",
+     "confidence": 0.7,
+     "explanation": "A bracket and the value that makes it zero often have different signs.",
+     "explanation_marked": "A bracket and the value that makes it zero often have different signs.",
+     "focus": "-5x"
+    },
+    "hint": "Look at each bracket in (x - 2)(x - 3) = 0 on its own.",
+    "hint_marked": "Look at each bracket in `(x - 2)(x - 3) = 0` on its own.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "(x - 2)(x - 3) = 0",
+      "latex": "\\left(x - 2\\right) \\left(x - 3\\right) = 0",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = -2 or x = -3",
+      "latex": "x = -2 \\text{ or } x = -3",
+      "status": "invalid",
+      "detail": "The values on this line do not come from the equation before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "sign_error",
+     "label": "A plus or minus flipped",
+     "confidence": 0.7,
+     "explanation": "A bracket and the value that makes it zero often have different signs.",
+     "explanation_marked": "A bracket and the value that makes it zero often have different signs.",
+     "focus": "-5x"
+    },
+    "hint": "(x + 7) is zero when x = -7, because -7 + 7 is 0.",
+    "hint_marked": "`(x + 7)` is zero when `x = -7`, because `-7 + 7` is `0`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "(x - 2)(x - 3) = 0",
+      "latex": "\\left(x - 2\\right) \\left(x - 3\\right) = 0",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = -2 or x = -3",
+      "latex": "x = -2 \\text{ or } x = -3",
+      "status": "invalid",
+      "detail": "The values on this line do not come from the equation before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "sign_error",
+     "label": "A plus or minus flipped",
+     "confidence": 0.7,
+     "explanation": "A bracket and the value that makes it zero often have different signs.",
+     "explanation_marked": "A bracket and the value that makes it zero often have different signs.",
+     "focus": "-5x"
+    },
+    "hint": "Put -2 into (x - 2). Does it give zero?",
+    "hint_marked": "Put `-2` into `(x - 2)`. Does it give zero?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "(x - 2)(x - 3) = 0": "\\left(x - 2\\right) \\left(x - 3\\right) = 0",
+   "(x + 7)": "x + 7",
+   "x = -7": "x = -7",
+   "-7 + 7": "-7 + 7",
+   "0": "0",
+   "-2": "-2",
+   "(x - 2)": "x - 2"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "solutions"
+   },
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": 0,
+    "type": "root",
+    "x": "-2"
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-arithmetic",
+  "problem": {
+   "id": "eq-linear-01",
+   "topic": "equations",
+   "type": "solve",
+   "title": "Two-step linear equation",
+   "prompt": "Solve 3x + 5 = 20",
+   "expr": null,
+   "equation": "3x + 5 = 20",
+   "var": "x",
+   "difficulty": 1,
+   "reference_steps": [
+    "3x = 15",
+    "x = 5"
+   ],
+   "answer": "x = 5",
+   "skills": [
+    "linear equations"
+   ]
+  },
+  "lines": [
+   "3x = 15",
+   "x = 4"
+  ],
+  "latex": [
+   "3 x = 15",
+   "x = 4"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3x = 15",
+      "latex": "3 x = 15",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = 4",
+      "latex": "x = 4",
+      "status": "invalid",
+      "detail": "One of the values on this line is off."
+     }
+    ],
+    "diagnosis": {
+     "type": "arithmetic_slip",
+     "label": "A number went wrong",
+     "confidence": 0.65,
+     "explanation": "A number went wrong on the way to your value.",
+     "explanation_marked": "A number went wrong on the way to your value.",
+     "focus": "4"
+    },
+    "hint": "Test what you wrote in 3x = 15.",
+    "hint_marked": "Test what you wrote in `3x = 15`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3x = 15",
+      "latex": "3 x = 15",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = 4",
+      "latex": "x = 4",
+      "status": "invalid",
+      "detail": "One of the values on this line is off."
+     }
+    ],
+    "diagnosis": {
+     "type": "arithmetic_slip",
+     "label": "A number went wrong",
+     "confidence": 0.65,
+     "explanation": "A number went wrong on the way to your value.",
+     "explanation_marked": "A number went wrong on the way to your value.",
+     "focus": "4"
+    },
+    "hint": "To test x = 6 in x + 7 = 13, work out 6 + 7 and compare it with 13.",
+    "hint_marked": "To test `x = 6` in `x + 7 = 13`, work out `6 + 7` and compare it with `13`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3x = 15",
+      "latex": "3 x = 15",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = 4",
+      "latex": "x = 4",
+      "status": "invalid",
+      "detail": "One of the values on this line is off."
+     }
+    ],
+    "diagnosis": {
+     "type": "arithmetic_slip",
+     "label": "A number went wrong",
+     "confidence": 0.65,
+     "explanation": "A number went wrong on the way to your value.",
+     "explanation_marked": "A number went wrong on the way to your value.",
+     "focus": "4"
+    },
+    "hint": "Put 4 in place of x in 3x = 15. Do both sides come out the same?",
+    "hint_marked": "Put `4` in place of `x` in `3x = 15`. Do both sides come out the same?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "3x = 15": "3 x = 15",
+   "x = 6": "x = 6",
+   "x + 7 = 13": "x + 7 = 13",
+   "6 + 7": "6 + 7",
+   "13": "13",
+   "4": "4",
+   "x": "x"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "solutions"
+   },
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": 0,
+    "type": "root",
+    "x": "4"
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-distribution",
+  "problem": {
+   "id": "alg-expand-01",
+   "topic": "algebra",
+   "type": "expand",
+   "title": "Expand a product with a constant",
+   "prompt": "Expand 3(x + 2)(x - 1)",
+   "expr": "3(x + 2)(x - 1)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "3(x^2 + x - 2)",
+    "3x^2 + 3x - 6"
+   ],
+   "answer": "3x^2 + 3x - 6",
+   "skills": [
+    "FOIL",
+    "distribution"
+   ]
+  },
+  "lines": [
+   "3(x^2 + x - 2)",
+   "3x^2 + x - 2"
+  ],
+  "latex": [
+   "3 \\left(x^{2} + x - 2\\right)",
+   "3 x^{2} + x - 2"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3(x^2 + x - 2)",
+      "latex": "3 \\left(x^{2} + x - 2\\right)",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "3x^2 + x - 2",
+      "latex": "3 x^{2} + x - 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the line before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "distribution_error",
+     "label": "Bracket only partly multiplied",
+     "confidence": 0.8,
+     "explanation": "The 3 in front of the bracket has to multiply every part inside it.",
+     "explanation_marked": "The `3` in front of the bracket has to multiply every part inside it.",
+     "focus": "3(x^2 + x - 2)"
+    },
+    "hint": "Look at how you opened 3(x^2 + x - 2).",
+    "hint_marked": "Look at how you opened `3(x^2 + x - 2)`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3(x^2 + x - 2)",
+      "latex": "3 \\left(x^{2} + x - 2\\right)",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "3x^2 + x - 2",
+      "latex": "3 x^{2} + x - 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the line before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "distribution_error",
+     "label": "Bracket only partly multiplied",
+     "confidence": 0.8,
+     "explanation": "The 3 in front of the bracket has to multiply every part inside it.",
+     "explanation_marked": "The `3` in front of the bracket has to multiply every part inside it.",
+     "focus": "3(x^2 + x - 2)"
+    },
+    "hint": "5(x + 4) becomes 5x + 20, so the 5 reaches both parts.",
+    "hint_marked": "`5(x + 4)` becomes `5x + 20`, so the `5` reaches both parts.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "3(x^2 + x - 2)",
+      "latex": "3 \\left(x^{2} + x - 2\\right)",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "3x^2 + x - 2",
+      "latex": "3 x^{2} + x - 2",
+      "status": "invalid",
+      "detail": "This line is not equal to the line before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "distribution_error",
+     "label": "Bracket only partly multiplied",
+     "confidence": 0.8,
+     "explanation": "The 3 in front of the bracket has to multiply every part inside it.",
+     "explanation_marked": "The `3` in front of the bracket has to multiply every part inside it.",
+     "focus": "3(x^2 + x - 2)"
+    },
+    "hint": "What does 3 do to the -2 inside (x^2 + x - 2)?",
+    "hint_marked": "What does `3` do to the `-2` inside `(x^2 + x - 2)`?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "3(x^2 + x - 2)": "3 \\left(x^{2} + x - 2\\right)",
+   "5(x + 4)": "5 \\left(x + 4\\right)",
+   "5x + 20": "5 x + 20",
+   "5": "5",
+   "3": "3",
+   "-2": "-2",
+   "(x^2 + x - 2)": "x^{2} + x - 2"
+  },
+  "table": {
+   "ok": true,
+   "xs": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "problem": [
+    "54",
+    "30",
+    "12",
+    "0",
+    "-6",
+    "-6",
+    "0",
+    "30",
+    "54",
+    "84",
+    "120",
+    "162",
+    "210"
+   ],
+   "lines": [
+    [
+     "54",
+     "30",
+     "12",
+     "0",
+     "-6",
+     "-6",
+     "0",
+     "30",
+     "54",
+     "84",
+     "120",
+     "162",
+     "210"
+    ],
+    [
+     "68",
+     "42",
+     "22",
+     "8",
+     "0",
+     "-2",
+     "2",
+     "28",
+     "50",
+     "78",
+     "112",
+     "152",
+     "198"
+    ]
+   ],
+   "same": [
+    true,
+    false
+   ],
+   "links": [
+    false
+   ],
+   "gaps": [
+    null,
+    null
+   ]
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "2",
+    "above": "12",
+    "line": "12"
+   },
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": 0,
+    "type": "value",
+    "x": "3",
+    "above": "30",
+    "line": "28"
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-exponent-add",
+  "problem": {
+   "id": "alg-simplify-03",
+   "topic": "algebra",
+   "type": "simplify",
+   "title": "Product and quotient of powers",
+   "prompt": "Simplify x^2 * x^3 / x^4",
+   "expr": "x^2 * x^3 / x^4",
+   "equation": null,
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "x^5 / x^4",
+    "x"
+   ],
+   "answer": "x",
+   "skills": [
+    "exponent rules"
+   ]
+  },
+  "lines": [
+   "x^6 / x^4",
+   "x^2"
+  ],
+  "latex": [
+   "\\frac{x^{6}}{x^{4}}",
+   "x^{2}"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^6 / x^4",
+      "latex": "\\frac{x^{6}}{x^{4}}",
+      "status": "invalid",
+      "detail": "This line is not equal to the original expression."
+     },
+     {
+      "index": 1,
+      "input": "x^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "exponent_rule_error",
+     "label": "Powers joined the wrong way",
+     "confidence": 0.8,
+     "explanation": "The small raised number says how many copies are multiplied, so count the copies.",
+     "explanation_marked": "The small raised number says how many copies are multiplied, so count the copies.",
+     "focus": "x^2 x^3"
+    },
+    "hint": "Look at how you joined the powers in x^2 x^3.",
+    "hint_marked": "Look at how you joined the powers in `x^2 x^3`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^6 / x^4",
+      "latex": "\\frac{x^{6}}{x^{4}}",
+      "status": "invalid",
+      "detail": "This line is not equal to the original expression."
+     },
+     {
+      "index": 1,
+      "input": "x^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "exponent_rule_error",
+     "label": "Powers joined the wrong way",
+     "confidence": 0.8,
+     "explanation": "The small raised number says how many copies are multiplied, so count the copies.",
+     "explanation_marked": "The small raised number says how many copies are multiplied, so count the copies.",
+     "focus": "x^2 x^3"
+    },
+    "hint": "x^4 * x^5 is x^9, because 4 copies and 5 copies sit side by side.",
+    "hint_marked": "`x^4 * x^5` is `x^9`, because `4` copies and `5` copies sit side by side.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 0,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^6 / x^4",
+      "latex": "\\frac{x^{6}}{x^{4}}",
+      "status": "invalid",
+      "detail": "This line is not equal to the original expression."
+     },
+     {
+      "index": 1,
+      "input": "x^2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "exponent_rule_error",
+     "label": "Powers joined the wrong way",
+     "confidence": 0.8,
+     "explanation": "The small raised number says how many copies are multiplied, so count the copies.",
+     "explanation_marked": "The small raised number says how many copies are multiplied, so count the copies.",
+     "focus": "x^2 x^3"
+    },
+    "hint": "Write x^2 x^3 out one copy at a time. How many copies do you count?",
+    "hint_marked": "Write `x^2 x^3` out one copy at a time. How many copies do you count?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x^2 x^3": "x^{2} x^{3}",
+   "x^4 * x^5": "x^{4} x^{5}",
+   "x^9": "x^{9}",
+   "4": "4",
+   "5": "5"
+  },
+  "table": {
+   "ok": true,
+   "xs": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "problem": [
+    "-5",
+    "-4",
+    "-3",
+    "-2",
+    "-1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "lines": [
+    [
+     "25",
+     "16",
+     "9",
+     "4",
+     "1",
+     "4",
+     "9",
+     "16",
+     "25",
+     "36",
+     "49",
+     "64"
+    ],
+    [
+     "25",
+     "16",
+     "9",
+     "4",
+     "1",
+     "4",
+     "9",
+     "16",
+     "25",
+     "36",
+     "49",
+     "64"
+    ]
+   ],
+   "same": [
+    false,
+    false
+   ],
+   "links": [
+    true
+   ],
+   "gaps": [
+    null,
+    null
+   ]
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": null,
+    "type": "value",
+    "x": "2",
+    "above": "2",
+    "line": "4"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-dropped-foil",
+  "problem": {
+   "id": "alg-expand-03",
+   "topic": "algebra",
+   "type": "expand",
+   "title": "Expand two binomials",
+   "prompt": "Expand (x - 2)(x + 5)",
+   "expr": "(x - 2)(x + 5)",
+   "equation": null,
+   "var": "x",
+   "difficulty": 1,
+   "reference_steps": [
+    "x^2 + 5x - 2x - 10",
+    "x^2 + 3x - 10"
+   ],
+   "answer": "x^2 + 3x - 10",
+   "skills": [
+    "FOIL",
+    "signs"
+   ]
+  },
+  "lines": [
+   "x^2 + 5x - 2x - 10",
+   "x^2 + 3x"
+  ],
+  "latex": [
+   "x^{2} + 5 x - 2 x - 10",
+   "x^{2} + 3 x"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^2 + 5x - 2x - 10",
+      "latex": "x^{2} + 5 x - 2 x - 10",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x^2 + 3x",
+      "latex": "x^{2} + 3 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the line before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "dropped_term",
+     "label": "Something went missing",
+     "confidence": 0.75,
+     "explanation": "One part of the line above did not make it into your line.",
+     "explanation_marked": "One part of the line above did not make it into your line.",
+     "focus": "-10"
+    },
+    "hint": "Tick off the parts of x^2 + 5x - 2x - 10 one by one against your line.",
+    "hint_marked": "Tick off the parts of `x^2 + 5x - 2x - 10` one by one against your line.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^2 + 5x - 2x - 10",
+      "latex": "x^{2} + 5 x - 2 x - 10",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x^2 + 3x",
+      "latex": "x^{2} + 3 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the line before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "dropped_term",
+     "label": "Something went missing",
+     "confidence": 0.75,
+     "explanation": "One part of the line above did not make it into your line.",
+     "explanation_marked": "One part of the line above did not make it into your line.",
+     "focus": "-10"
+    },
+    "hint": "Tidying 4x + 9 + 2x gives 6x + 9, and the 9 stays even though nothing joins it.",
+    "hint_marked": "Tidying `4x + 9 + 2x` gives `6x + 9`, and the `9` stays even though nothing joins it.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^2 + 5x - 2x - 10",
+      "latex": "x^{2} + 5 x - 2 x - 10",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x^2 + 3x",
+      "latex": "x^{2} + 3 x",
+      "status": "invalid",
+      "detail": "This line is not equal to the line before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "dropped_term",
+     "label": "Something went missing",
+     "confidence": 0.75,
+     "explanation": "One part of the line above did not make it into your line.",
+     "explanation_marked": "One part of the line above did not make it into your line.",
+     "focus": "-10"
+    },
+    "hint": "Which part of x^2 + 5x - 2x - 10 has no partner in x^2 + 3x?",
+    "hint_marked": "Which part of `x^2 + 5x - 2x - 10` has no partner in `x^2 + 3x`?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x^2 + 5x - 2x - 10": "x^{2} + 5 x - 2 x - 10",
+   "4x + 9 + 2x": "4 x + 9 + 2 x",
+   "6x + 9": "6 x + 9",
+   "9": "9",
+   "x^2 + 3x": "x^{2} + 3 x"
+  },
+  "table": {
+   "ok": true,
+   "xs": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "problem": [
+    "0",
+    "-6",
+    "-10",
+    "-12",
+    "-12",
+    "-10",
+    "-6",
+    "0",
+    "8",
+    "18",
+    "30",
+    "44",
+    "60",
+    "78"
+   ],
+   "lines": [
+    [
+     "0",
+     "-6",
+     "-10",
+     "-12",
+     "-12",
+     "-10",
+     "-6",
+     "0",
+     "8",
+     "18",
+     "30",
+     "44",
+     "60",
+     "78"
+    ],
+    [
+     "10",
+     "4",
+     "0",
+     "-2",
+     "-2",
+     "0",
+     "4",
+     "10",
+     "18",
+     "28",
+     "40",
+     "54",
+     "70",
+     "88"
+    ]
+   ],
+   "same": [
+    true,
+    false
+   ],
+   "links": [
+    false
+   ],
+   "gaps": [
+    null,
+    "10"
+   ]
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "value",
+    "x": "2",
+    "above": "0",
+    "line": "0"
+   },
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": 0,
+    "type": "value",
+    "x": "2",
+    "above": "0",
+    "line": "10"
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-one-sided",
+  "problem": {
+   "id": "eq-linear-02",
+   "topic": "equations",
+   "type": "solve",
+   "title": "Linear equation with brackets",
+   "prompt": "Solve 2(x - 3) = x + 4",
+   "expr": null,
+   "equation": "2(x - 3) = x + 4",
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "2x - 6 = x + 4",
+    "x - 6 = 4",
+    "x = 10"
+   ],
+   "answer": "x = 10",
+   "skills": [
+    "linear equations",
+    "distribution"
+   ]
+  },
+  "lines": [
+   "2x - 6 = x + 4",
+   "x - 6 = 4",
+   "x = 4"
+  ],
+  "latex": [
+   "2 x - 6 = x + 4",
+   "x - 6 = 4",
+   "x = 4"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 2,
+    "steps": [
+     {
+      "index": 0,
+      "input": "2x - 6 = x + 4",
+      "latex": "2 x - 6 = x + 4",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x - 6 = 4",
+      "latex": "x - 6 = 4",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 2,
+      "input": "x = 4",
+      "latex": "x = 4",
+      "status": "invalid",
+      "detail": "One side was changed without the other."
+     }
+    ],
+    "diagnosis": {
+     "type": "invalid_equation_step",
+     "label": "The two sides lost balance",
+     "confidence": 0.65,
+     "explanation": "Your value does not fit the equation above.",
+     "explanation_marked": "Your value does not fit the equation above.",
+     "focus": "x - 6 = 4"
+    },
+    "hint": "Test what you wrote in x - 6 = 4.",
+    "hint_marked": "Test what you wrote in `x - 6 = 4`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 2,
+    "steps": [
+     {
+      "index": 0,
+      "input": "2x - 6 = x + 4",
+      "latex": "2 x - 6 = x + 4",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x - 6 = 4",
+      "latex": "x - 6 = 4",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 2,
+      "input": "x = 4",
+      "latex": "x = 4",
+      "status": "invalid",
+      "detail": "One side was changed without the other."
+     }
+    ],
+    "diagnosis": {
+     "type": "invalid_equation_step",
+     "label": "The two sides lost balance",
+     "confidence": 0.65,
+     "explanation": "Your value does not fit the equation above.",
+     "explanation_marked": "Your value does not fit the equation above.",
+     "focus": "x - 6 = 4"
+    },
+    "hint": "To test x = 8 in x + 5 = 13, work out 8 + 5 and compare it with 13.",
+    "hint_marked": "To test `x = 8` in `x + 5 = 13`, work out `8 + 5` and compare it with `13`.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 2,
+    "steps": [
+     {
+      "index": 0,
+      "input": "2x - 6 = x + 4",
+      "latex": "2 x - 6 = x + 4",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x - 6 = 4",
+      "latex": "x - 6 = 4",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 2,
+      "input": "x = 4",
+      "latex": "x = 4",
+      "status": "invalid",
+      "detail": "One side was changed without the other."
+     }
+    ],
+    "diagnosis": {
+     "type": "invalid_equation_step",
+     "label": "The two sides lost balance",
+     "confidence": 0.65,
+     "explanation": "Your value does not fit the equation above.",
+     "explanation_marked": "Your value does not fit the equation above.",
+     "focus": "x - 6 = 4"
+    },
+    "hint": "Put 4 in place of x in x - 6 = 4. Do both sides come out the same?",
+    "hint_marked": "Put `4` in place of `x` in `x - 6 = 4`. Do both sides come out the same?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x - 6 = 4": "x - 6 = 4",
+   "x = 8": "x = 8",
+   "x + 5 = 13": "x + 5 = 13",
+   "8 + 5": "8 + 5",
+   "13": "13",
+   "4": "4",
+   "x": "x"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "solutions"
+   },
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": 0,
+    "type": "solutions"
+   },
+   {
+    "ok": true,
+    "kind": "differ",
+    "above_index": 1,
+    "type": "root",
+    "x": "4"
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-lost-x",
+  "problem": {
+   "id": "eq-quad-02",
+   "topic": "equations",
+   "type": "solve",
+   "title": "A quadratic with no constant term",
+   "prompt": "Solve x^2 = 5x",
+   "expr": null,
+   "equation": "x^2 = 5x",
+   "var": "x",
+   "difficulty": 2,
+   "reference_steps": [
+    "x^2 - 5x = 0",
+    "x(x - 5) = 0",
+    "x = 0 or x = 5"
+   ],
+   "answer": "x = 0 or x = 5",
+   "skills": [
+    "quadratics",
+    "factoring",
+    "zero product"
+   ]
+  },
+  "lines": [
+   "x^2 = 5x",
+   "x = 5"
+  ],
+  "latex": [
+   "x^{2} = 5 x",
+   "x = 5"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^2 = 5x",
+      "latex": "x^{2} = 5 x",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = 5",
+      "latex": "x = 5",
+      "status": "invalid",
+      "detail": "This line has fewer solutions than the equation before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "lost_solution",
+     "label": "An answer went missing",
+     "confidence": 0.75,
+     "explanation": "An equation can be true for more than one value, and your list is short.",
+     "explanation_marked": "An equation can be true for more than one value, and your list is short.",
+     "focus": "x^2 = 5x"
+    },
+    "hint": "Look at x^2 = 5x again and ask how many values can make it true.",
+    "hint_marked": "Look at `x^2 = 5x` again and ask how many values can make it true.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^2 = 5x",
+      "latex": "x^{2} = 5 x",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = 5",
+      "latex": "x = 5",
+      "status": "invalid",
+      "detail": "This line has fewer solutions than the equation before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "lost_solution",
+     "label": "An answer went missing",
+     "confidence": 0.75,
+     "explanation": "An equation can be true for more than one value, and your list is short.",
+     "explanation_marked": "An equation can be true for more than one value, and your list is short.",
+     "focus": "x^2 = 5x"
+    },
+    "hint": "(x - 9)(x + 4) = 0 has two answers, one from each bracket.",
+    "hint_marked": "`(x - 9)(x + 4) = 0` has two answers, one from each bracket.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^2 = 5x",
+      "latex": "x^{2} = 5 x",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x = 5",
+      "latex": "x = 5",
+      "status": "invalid",
+      "detail": "This line has fewer solutions than the equation before it."
+     }
+    ],
+    "diagnosis": {
+     "type": "lost_solution",
+     "label": "An answer went missing",
+     "confidence": 0.75,
+     "explanation": "An equation can be true for more than one value, and your list is short.",
+     "explanation_marked": "An equation can be true for more than one value, and your list is short.",
+     "focus": "x^2 = 5x"
+    },
+    "hint": "You wrote one value. What other value of x makes x^2 = 5x true?",
+    "hint_marked": "You wrote one value. What other value of `x` makes `x^2 = 5x` true?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x^2 = 5x": "x^{2} = 5 x",
+   "(x - 9)(x + 4) = 0": "\\left(x - 9\\right) \\left(x + 4\\right) = 0",
+   "x": "x"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "solutions"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-lost-x-cubic",
+  "problem": {
+   "id": "eq-quad-06",
+   "topic": "equations",
+   "type": "solve",
+   "title": "A cubic equation",
+   "prompt": "Solve x^3 = 4x",
+   "expr": null,
+   "equation": "x^3 = 4x",
+   "var": "x",
+   "difficulty": 3,
+   "reference_steps": [
+    "x^3 - 4x = 0",
+    "x(x - 2)(x + 2) = 0",
+    "x = 0 or x = 2 or x = -2"
+   ],
+   "answer": "x = 0 or x = 2 or x = -2",
+   "skills": [
+    "factoring",
+    "zero product"
+   ]
+  },
+  "lines": [
+   "x^3 = 4x",
+   "x^2 = 4",
+   "x = 2 or x = -2"
+  ],
+  "latex": [
+   "x^{3} = 4 x",
+   "x^{2} = 4",
+   "x = 2 \\text{ or } x = -2"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^3 = 4x",
+      "latex": "x^{3} = 4 x",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x^2 = 4",
+      "latex": "x^{2} = 4",
+      "status": "invalid",
+      "detail": "This line has fewer solutions than the equation before it."
+     },
+     {
+      "index": 2,
+      "input": "x = 2 or x = -2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "lost_solution",
+     "label": "An answer went missing",
+     "confidence": 0.75,
+     "explanation": "Dividing by x or taking a root can throw an answer away.",
+     "explanation_marked": "Dividing by `x` or taking a root can throw an answer away.",
+     "focus": "x^3 = 4x"
+    },
+    "hint": "Look at what disappeared between x^3 = 4x and your line.",
+    "hint_marked": "Look at what disappeared between `x^3 = 4x` and your line.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^3 = 4x",
+      "latex": "x^{3} = 4 x",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x^2 = 4",
+      "latex": "x^{2} = 4",
+      "status": "invalid",
+      "detail": "This line has fewer solutions than the equation before it."
+     },
+     {
+      "index": 2,
+      "input": "x = 2 or x = -2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "lost_solution",
+     "label": "An answer went missing",
+     "confidence": 0.75,
+     "explanation": "Dividing by x or taking a root can throw an answer away.",
+     "explanation_marked": "Dividing by `x` or taking a root can throw an answer away.",
+     "focus": "x^3 = 4x"
+    },
+    "hint": "x^2 = 7x can be written x(x - 7) = 0, and that keeps both answers.",
+    "hint_marked": "`x^2 = 7x` can be written `x(x - 7) = 0`, and that keeps both answers.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 1,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x^3 = 4x",
+      "latex": "x^{3} = 4 x",
+      "status": "restatement",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "x^2 = 4",
+      "latex": "x^{2} = 4",
+      "status": "invalid",
+      "detail": "This line has fewer solutions than the equation before it."
+     },
+     {
+      "index": 2,
+      "input": "x = 2 or x = -2",
+      "latex": "",
+      "status": "not_checked",
+      "detail": "Fix the earlier line first."
+     }
+    ],
+    "diagnosis": {
+     "type": "lost_solution",
+     "label": "An answer went missing",
+     "confidence": 0.75,
+     "explanation": "Dividing by x or taking a root can throw an answer away.",
+     "explanation_marked": "Dividing by `x` or taking a root can throw an answer away.",
+     "focus": "x^3 = 4x"
+    },
+    "hint": "Which value of x makes x^3 = 4x true but not x^2 = 4?",
+    "hint_marked": "Which value of `x` makes `x^3 = 4x` true but not `x^2 = 4`?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "x^3 = 4x": "x^{3} = 4 x",
+   "x^2 = 7x": "x^{2} = 7 x",
+   "x(x - 7) = 0": "x \\left(x - 7\\right) = 0",
+   "x": "x",
+   "x^2 = 4": "x^{2} = 4"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "solutions"
+   },
+   {
+    "ok": false
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ },
+ {
+  "id": "demo-extraneous",
+  "problem": {
+   "id": "eq-radical-01",
+   "topic": "equations",
+   "type": "solve",
+   "title": "Equation with a square root",
+   "prompt": "Solve sqrt(x + 2) = x",
+   "expr": null,
+   "equation": "sqrt(x + 2) = x",
+   "var": "x",
+   "difficulty": 3,
+   "reference_steps": [
+    "x + 2 = x^2",
+    "(x - 2)(x + 1) = 0",
+    "x = 2"
+   ],
+   "answer": "x = 2",
+   "skills": [
+    "radical equations",
+    "extraneous solutions",
+    "squaring"
+   ]
+  },
+  "lines": [
+   "x + 2 = x^2",
+   "(x - 2)(x + 1) = 0",
+   "x = 2 or x = -1"
+  ],
+  "latex": [
+   "x + 2 = x^{2}",
+   "\\left(x - 2\\right) \\left(x + 1\\right) = 0",
+   "x = 2 \\text{ or } x = -1"
+  ],
+  "results": [
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 2,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x + 2 = x^2",
+      "latex": "x + 2 = x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "(x - 2)(x + 1) = 0",
+      "latex": "\\left(x - 2\\right) \\left(x + 1\\right) = 0",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 2,
+      "input": "x = 2 or x = -1",
+      "latex": "x = 2 \\text{ or } x = -1",
+      "status": "invalid",
+      "detail": "This line lists a value that is not a solution of the original equation."
+     }
+    ],
+    "diagnosis": {
+     "type": "extraneous_solution",
+     "label": "An answer that does not work",
+     "confidence": 0.75,
+     "explanation": "Some steps can create a value that does not work in the first equation.",
+     "explanation_marked": "Some steps can create a value that does not work in the first equation.",
+     "focus": "-1"
+    },
+    "hint": "Test your values in the equation you started with, sqrt(x + 2) = x.",
+    "hint_marked": "Test your values in the equation you started with, `sqrt(x + 2) = x`.",
+    "hint_level": 1,
+    "max_hint_level": 3,
+    "notes": [
+     {
+      "type": "check_roots",
+      "text": "Squaring or multiplying by an expression can add extra roots: check every root in the original equation at the end."
+     }
+    ],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 2,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x + 2 = x^2",
+      "latex": "x + 2 = x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "(x - 2)(x + 1) = 0",
+      "latex": "\\left(x - 2\\right) \\left(x + 1\\right) = 0",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 2,
+      "input": "x = 2 or x = -1",
+      "latex": "x = 2 \\text{ or } x = -1",
+      "status": "invalid",
+      "detail": "This line lists a value that is not a solution of the original equation."
+     }
+    ],
+    "diagnosis": {
+     "type": "extraneous_solution",
+     "label": "An answer that does not work",
+     "confidence": 0.75,
+     "explanation": "Some steps can create a value that does not work in the first equation.",
+     "explanation_marked": "Some steps can create a value that does not work in the first equation.",
+     "focus": "-1"
+    },
+    "hint": "x = 7 squared gives x^2 = 49, which also lets -7 in.",
+    "hint_marked": "`x = 7` squared gives `x^2 = 49`, which also lets `-7` in.",
+    "hint_level": 2,
+    "max_hint_level": 3,
+    "notes": [
+     {
+      "type": "check_roots",
+      "text": "Squaring or multiplying by an expression can add extra roots: check every root in the original equation at the end."
+     }
+    ],
+    "elapsed_ms": 0
+   },
+   {
+    "ok": false,
+    "final_status": "incorrect",
+    "first_error_index": 2,
+    "steps": [
+     {
+      "index": 0,
+      "input": "x + 2 = x^2",
+      "latex": "x + 2 = x^{2}",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 1,
+      "input": "(x - 2)(x + 1) = 0",
+      "latex": "\\left(x - 2\\right) \\left(x + 1\\right) = 0",
+      "status": "valid",
+      "detail": ""
+     },
+     {
+      "index": 2,
+      "input": "x = 2 or x = -1",
+      "latex": "x = 2 \\text{ or } x = -1",
+      "status": "invalid",
+      "detail": "This line lists a value that is not a solution of the original equation."
+     }
+    ],
+    "diagnosis": {
+     "type": "extraneous_solution",
+     "label": "An answer that does not work",
+     "confidence": 0.75,
+     "explanation": "Some steps can create a value that does not work in the first equation.",
+     "explanation_marked": "Some steps can create a value that does not work in the first equation.",
+     "focus": "-1"
+    },
+    "hint": "Put 2 and -1 into sqrt(x + 2) = x one at a time. Does each one make it true?",
+    "hint_marked": "Put `2` and `-1` into `sqrt(x + 2) = x` one at a time. Does each one make it true?",
+    "hint_level": 3,
+    "max_hint_level": 3,
+    "notes": [
+     {
+      "type": "check_roots",
+      "text": "Squaring or multiplying by an expression can add extra roots: check every root in the original equation at the end."
+     }
+    ],
+    "elapsed_ms": 0
+   }
+  ],
+  "math": {
+   "sqrt(x + 2) = x": "\\sqrt{x + 2} = x",
+   "x = 7": "x = 7",
+   "x^2 = 49": "x^{2} = 49",
+   "-7": "-7",
+   "2": "2",
+   "-1": "-1"
+  },
+  "table": {
+   "ok": false
+  },
+  "probes": [
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": null,
+    "type": "solutions"
+   },
+   {
+    "ok": true,
+    "kind": "same",
+    "above_index": 0,
+    "type": "solutions"
+   },
+   {
+    "ok": false
+   }
+  ],
+  "lastRight": false
+ }
+]

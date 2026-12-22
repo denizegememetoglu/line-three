@@ -1,0 +1,998 @@
+[
+  {
+    "id": "alg-simplify-01",
+    "topic": "algebra",
+    "type": "simplify",
+    "title": "Cancel a common factor",
+    "prompt": "Simplify (x^2 - 9)/(x - 3)",
+    "expr": "(x^2 - 9)/(x - 3)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "(x - 3)(x + 3)/(x - 3)",
+      "x + 3"
+    ],
+    "answer": "x + 3",
+    "skills": [
+      "difference of squares",
+      "cancelling"
+    ]
+  },
+  {
+    "id": "alg-simplify-02",
+    "topic": "algebra",
+    "type": "simplify",
+    "title": "Combine like terms",
+    "prompt": "Simplify 2x + 3x - x + 4",
+    "expr": "2x + 3x - x + 4",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "5x - x + 4",
+      "4x + 4"
+    ],
+    "answer": "4x + 4",
+    "skills": [
+      "like terms"
+    ]
+  },
+  {
+    "id": "alg-simplify-03",
+    "topic": "algebra",
+    "type": "simplify",
+    "title": "Product and quotient of powers",
+    "prompt": "Simplify x^2 * x^3 / x^4",
+    "expr": "x^2 * x^3 / x^4",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "x^5 / x^4",
+      "x"
+    ],
+    "answer": "x",
+    "skills": [
+      "exponent rules"
+    ]
+  },
+  {
+    "id": "alg-simplify-04",
+    "topic": "algebra",
+    "type": "simplify",
+    "title": "Add two fractions",
+    "prompt": "Write 1/x + 1/(x+1) as a single fraction",
+    "expr": "1/x + 1/(x+1)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "(x+1)/(x(x+1)) + x/(x(x+1))",
+      "(2x+1)/(x(x+1))"
+    ],
+    "answer": "(2x+1)/(x(x+1))",
+    "skills": [
+      "fractions",
+      "common denominator"
+    ]
+  },
+  {
+    "id": "alg-simplify-05",
+    "topic": "algebra",
+    "type": "simplify",
+    "title": "Distribute with a minus sign",
+    "prompt": "Simplify 3(x + 2) - 2(x - 1)",
+    "expr": "3(x + 2) - 2(x - 1)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "3x + 6 - 2x + 2",
+      "x + 8"
+    ],
+    "answer": "x + 8",
+    "skills": [
+      "distribution",
+      "signs"
+    ]
+  },
+  {
+    "id": "alg-simplify-06",
+    "topic": "algebra",
+    "type": "simplify",
+    "title": "Divide a polynomial by a monomial",
+    "prompt": "Simplify (4x^3 - 2x^2)/(2x)",
+    "expr": "(4x^3 - 2x^2)/(2x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "4x^3/(2x) - 2x^2/(2x)",
+      "2x^2 - x"
+    ],
+    "answer": "2x^2 - x",
+    "skills": [
+      "fractions",
+      "exponent rules"
+    ]
+  },
+  {
+    "id": "alg-expand-01",
+    "topic": "algebra",
+    "type": "expand",
+    "title": "Expand a product with a constant",
+    "prompt": "Expand 3(x + 2)(x - 1)",
+    "expr": "3(x + 2)(x - 1)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "3(x^2 + x - 2)",
+      "3x^2 + 3x - 6"
+    ],
+    "answer": "3x^2 + 3x - 6",
+    "skills": [
+      "FOIL",
+      "distribution"
+    ]
+  },
+  {
+    "id": "alg-expand-02",
+    "topic": "algebra",
+    "type": "expand",
+    "title": "Square of a binomial",
+    "prompt": "Expand (x + 3)^2",
+    "expr": "(x + 3)^2",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "(x + 3)(x + 3)",
+      "x^2 + 3x + 3x + 9",
+      "x^2 + 6x + 9"
+    ],
+    "answer": "x^2 + 6x + 9",
+    "skills": [
+      "binomial square",
+      "FOIL"
+    ]
+  },
+  {
+    "id": "alg-expand-03",
+    "topic": "algebra",
+    "type": "expand",
+    "title": "Expand two binomials",
+    "prompt": "Expand (x - 2)(x + 5)",
+    "expr": "(x - 2)(x + 5)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "x^2 + 5x - 2x - 10",
+      "x^2 + 3x - 10"
+    ],
+    "answer": "x^2 + 3x - 10",
+    "skills": [
+      "FOIL",
+      "signs"
+    ]
+  },
+  {
+    "id": "alg-expand-04",
+    "topic": "algebra",
+    "type": "expand",
+    "title": "Distribute a monomial",
+    "prompt": "Expand 2x(x^2 - 3x + 4)",
+    "expr": "2x(x^2 - 3x + 4)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "2x * x^2 - 2x * 3x + 2x * 4",
+      "2x^3 - 6x^2 + 8x"
+    ],
+    "answer": "2x^3 - 6x^2 + 8x",
+    "skills": [
+      "distribution",
+      "exponent rules"
+    ]
+  },
+  {
+    "id": "alg-expand-05",
+    "topic": "algebra",
+    "type": "expand",
+    "title": "Binomial times trinomial",
+    "prompt": "Expand (2x - 1)(x^2 + x + 3)",
+    "expr": "(2x - 1)(x^2 + x + 3)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "2x^3 + 2x^2 + 6x - x^2 - x - 3",
+      "2x^3 + x^2 + 5x - 3"
+    ],
+    "answer": "2x^3 + x^2 + 5x - 3",
+    "skills": [
+      "distribution",
+      "like terms"
+    ]
+  },
+  {
+    "id": "alg-factor-01",
+    "topic": "algebra",
+    "type": "factor",
+    "title": "Difference of squares",
+    "prompt": "Factor x^2 - 49",
+    "expr": "x^2 - 49",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "x^2 - 7^2",
+      "(x - 7)(x + 7)"
+    ],
+    "answer": "(x - 7)(x + 7)",
+    "skills": [
+      "difference of squares"
+    ]
+  },
+  {
+    "id": "alg-factor-02",
+    "topic": "algebra",
+    "type": "factor",
+    "title": "Difference of squares with a coefficient",
+    "prompt": "Factor 4x^2 - 25",
+    "expr": "4x^2 - 25",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "(2x)^2 - 5^2",
+      "(2x - 5)(2x + 5)"
+    ],
+    "answer": "(2x - 5)(2x + 5)",
+    "skills": [
+      "difference of squares"
+    ]
+  },
+  {
+    "id": "alg-factor-03",
+    "topic": "algebra",
+    "type": "factor",
+    "title": "Simple trinomial",
+    "prompt": "Factor x^2 + 7x + 12",
+    "expr": "x^2 + 7x + 12",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "x^2 + 3x + 4x + 12",
+      "x(x + 3) + 4(x + 3)",
+      "(x + 3)(x + 4)"
+    ],
+    "answer": "(x + 3)(x + 4)",
+    "skills": [
+      "trinomials",
+      "grouping"
+    ]
+  },
+  {
+    "id": "alg-factor-04",
+    "topic": "algebra",
+    "type": "factor",
+    "title": "Trinomial with a leading coefficient",
+    "prompt": "Factor 2x^2 - 5x - 3",
+    "expr": "2x^2 - 5x - 3",
+    "equation": null,
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "2x^2 - 6x + x - 3",
+      "2x(x - 3) + (x - 3)",
+      "(2x + 1)(x - 3)"
+    ],
+    "answer": "(2x + 1)(x - 3)",
+    "skills": [
+      "trinomials",
+      "grouping"
+    ]
+  },
+  {
+    "id": "alg-factor-05",
+    "topic": "algebra",
+    "type": "factor",
+    "title": "Common factor first",
+    "prompt": "Factor 3x^2 - 12x + 9",
+    "expr": "3x^2 - 12x + 9",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "3(x^2 - 4x + 3)",
+      "3(x - 1)(x - 3)"
+    ],
+    "answer": "3(x - 1)(x - 3)",
+    "skills": [
+      "common factor",
+      "trinomials"
+    ]
+  },
+  {
+    "id": "alg-factor-06",
+    "topic": "algebra",
+    "type": "factor",
+    "title": "Factor by grouping",
+    "prompt": "Factor x^3 + 2x^2 + 3x + 6",
+    "expr": "x^3 + 2x^2 + 3x + 6",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "x^2(x + 2) + 3(x + 2)",
+      "(x^2 + 3)(x + 2)"
+    ],
+    "answer": "(x^2 + 3)(x + 2)",
+    "skills": [
+      "grouping",
+      "common factor"
+    ]
+  },
+  {
+    "id": "eq-linear-01",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Two-step linear equation",
+    "prompt": "Solve 3x + 5 = 20",
+    "expr": null,
+    "equation": "3x + 5 = 20",
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "3x = 15",
+      "x = 5"
+    ],
+    "answer": "x = 5",
+    "skills": [
+      "linear equations"
+    ]
+  },
+  {
+    "id": "eq-linear-02",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Linear equation with brackets",
+    "prompt": "Solve 2(x - 3) = x + 4",
+    "expr": null,
+    "equation": "2(x - 3) = x + 4",
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "2x - 6 = x + 4",
+      "x - 6 = 4",
+      "x = 10"
+    ],
+    "answer": "x = 10",
+    "skills": [
+      "linear equations",
+      "distribution"
+    ]
+  },
+  {
+    "id": "eq-linear-03",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Linear equation with fractions",
+    "prompt": "Solve x/2 + x/3 = 5",
+    "expr": null,
+    "equation": "x/2 + x/3 = 5",
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "3x/6 + 2x/6 = 5",
+      "5x/6 = 5",
+      "5x = 30",
+      "x = 6"
+    ],
+    "answer": "x = 6",
+    "skills": [
+      "linear equations",
+      "fractions"
+    ]
+  },
+  {
+    "id": "eq-linear-04",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Clear the denominators",
+    "prompt": "Solve (2x - 1)/3 = x/2 + 1",
+    "expr": null,
+    "equation": "(2x - 1)/3 = x/2 + 1",
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "2(2x - 1) = 3x + 6",
+      "4x - 2 = 3x + 6",
+      "x = 8"
+    ],
+    "answer": "x = 8",
+    "skills": [
+      "linear equations",
+      "fractions"
+    ]
+  },
+  {
+    "id": "eq-quad-01",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Quadratic by factoring",
+    "prompt": "Solve x^2 - 5x + 6 = 0",
+    "expr": null,
+    "equation": "x^2 - 5x + 6 = 0",
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "(x - 2)(x - 3) = 0",
+      "x = 2 or x = 3"
+    ],
+    "answer": "x = 2 or x = 3",
+    "skills": [
+      "quadratics",
+      "factoring"
+    ]
+  },
+  {
+    "id": "eq-quad-02",
+    "topic": "equations",
+    "type": "solve",
+    "title": "A quadratic with no constant term",
+    "prompt": "Solve x^2 = 5x",
+    "expr": null,
+    "equation": "x^2 = 5x",
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "x^2 - 5x = 0",
+      "x(x - 5) = 0",
+      "x = 0 or x = 5"
+    ],
+    "answer": "x = 0 or x = 5",
+    "skills": [
+      "quadratics",
+      "factoring",
+      "zero product"
+    ]
+  },
+  {
+    "id": "eq-quad-03",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Quadratic with a leading coefficient",
+    "prompt": "Solve 2x^2 + 3x - 2 = 0",
+    "expr": null,
+    "equation": "2x^2 + 3x - 2 = 0",
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "(2x - 1)(x + 2) = 0",
+      "x = 1/2 or x = -2"
+    ],
+    "answer": "x = 1/2 or x = -2",
+    "skills": [
+      "quadratics",
+      "factoring"
+    ]
+  },
+  {
+    "id": "eq-quad-04",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Quadratic formula",
+    "prompt": "Solve x^2 - 4x - 1 = 0 with the quadratic formula",
+    "expr": null,
+    "equation": "x^2 - 4x - 1 = 0",
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "x = (4 ± sqrt(16 + 4))/2",
+      "x = (4 ± sqrt(20))/2",
+      "x = 2 ± sqrt(5)"
+    ],
+    "answer": "x = 2 ± sqrt(5)",
+    "skills": [
+      "quadratic formula",
+      "radicals"
+    ]
+  },
+  {
+    "id": "eq-quad-05",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Solve with a square root",
+    "prompt": "Solve 3x^2 = 27",
+    "expr": null,
+    "equation": "3x^2 = 27",
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "x^2 = 9",
+      "x = ±3"
+    ],
+    "answer": "x = ±3",
+    "skills": [
+      "quadratics",
+      "square roots"
+    ]
+  },
+  {
+    "id": "eq-quad-06",
+    "topic": "equations",
+    "type": "solve",
+    "title": "A cubic equation",
+    "prompt": "Solve x^3 = 4x",
+    "expr": null,
+    "equation": "x^3 = 4x",
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "x^3 - 4x = 0",
+      "x(x - 2)(x + 2) = 0",
+      "x = 0 or x = 2 or x = -2"
+    ],
+    "answer": "x = 0 or x = 2 or x = -2",
+    "skills": [
+      "factoring",
+      "zero product"
+    ]
+  },
+  {
+    "id": "eq-rational-01",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Equation with fractions in x",
+    "prompt": "Solve 3/(x - 2) = 1 + 1/(x - 2), x ≠ 2",
+    "expr": null,
+    "equation": "3/(x - 2) = 1 + 1/(x - 2)",
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "3 = (x - 2) + 1",
+      "3 = x - 1",
+      "x = 4"
+    ],
+    "answer": "x = 4",
+    "skills": [
+      "rational equations",
+      "excluded values"
+    ]
+  },
+  {
+    "id": "eq-radical-01",
+    "topic": "equations",
+    "type": "solve",
+    "title": "Equation with a square root",
+    "prompt": "Solve sqrt(x + 2) = x",
+    "expr": null,
+    "equation": "sqrt(x + 2) = x",
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "x + 2 = x^2",
+      "(x - 2)(x + 1) = 0",
+      "x = 2"
+    ],
+    "answer": "x = 2",
+    "skills": [
+      "radical equations",
+      "extraneous solutions",
+      "squaring"
+    ]
+  },
+  {
+    "id": "deriv-power-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Power rule term by term",
+    "prompt": "Differentiate f(x) = x^5 - 3x^2 + 4x",
+    "expr": "x^5 - 3x^2 + 4x",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "d/dx(x^5) - 3 d/dx(x^2) + 4 d/dx(x)",
+      "5x^4 - 6x + 4"
+    ],
+    "answer": "5x^4 - 6x + 4",
+    "skills": [
+      "power rule",
+      "sum rule"
+    ]
+  },
+  {
+    "id": "deriv-power-02",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Power rule with a reciprocal",
+    "prompt": "Differentiate f(x) = 3x^4 + 1/x",
+    "expr": "3x^4 + 1/x",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "d/dx(3x^4) + d/dx(x^(-1))",
+      "12x^3 - x^(-2)",
+      "12x^3 - 1/x^2"
+    ],
+    "answer": "12x^3 - 1/x^2",
+    "skills": [
+      "power rule",
+      "negative exponents"
+    ]
+  },
+  {
+    "id": "deriv-product-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Product rule with sine",
+    "prompt": "Differentiate f(x) = x^2 sin(x)",
+    "expr": "x^2 sin(x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "d/dx(x^2) sin(x) + x^2 d/dx(sin(x))",
+      "2x sin(x) + x^2 cos(x)"
+    ],
+    "answer": "2x sin(x) + x^2 cos(x)",
+    "skills": [
+      "product rule",
+      "trig derivatives"
+    ]
+  },
+  {
+    "id": "deriv-product-02",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Product rule with a logarithm",
+    "prompt": "Differentiate f(x) = x ln(x)",
+    "expr": "x ln(x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "d/dx(x) ln(x) + x d/dx(ln(x))",
+      "ln(x) + x * 1/x",
+      "ln(x) + 1"
+    ],
+    "answer": "ln(x) + 1",
+    "skills": [
+      "product rule",
+      "log derivatives"
+    ]
+  },
+  {
+    "id": "deriv-quotient-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Quotient rule",
+    "prompt": "Differentiate f(x) = x/(x^2 + 1)",
+    "expr": "x/(x^2 + 1)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "(d/dx(x)(x^2 + 1) - x d/dx(x^2 + 1))/(x^2 + 1)^2",
+      "((x^2 + 1) - x * 2x)/(x^2 + 1)^2",
+      "(1 - x^2)/(x^2 + 1)^2"
+    ],
+    "answer": "(1 - x^2)/(x^2 + 1)^2",
+    "skills": [
+      "quotient rule"
+    ]
+  },
+  {
+    "id": "deriv-quotient-02",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Quotient rule with sine",
+    "prompt": "Differentiate f(x) = sin(x)/x",
+    "expr": "sin(x)/x",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "(d/dx(sin(x)) x - sin(x) d/dx(x))/x^2",
+      "(x cos(x) - sin(x))/x^2"
+    ],
+    "answer": "(x cos(x) - sin(x))/x^2",
+    "skills": [
+      "quotient rule",
+      "trig derivatives"
+    ]
+  },
+  {
+    "id": "deriv-chain-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Chain rule with a power",
+    "prompt": "Differentiate f(x) = (2x + 1)^5",
+    "expr": "(2x + 1)^5",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "5(2x + 1)^4 d/dx(2x + 1)",
+      "5(2x + 1)^4 * 2",
+      "10(2x + 1)^4"
+    ],
+    "answer": "10(2x + 1)^4",
+    "skills": [
+      "chain rule",
+      "power rule"
+    ]
+  },
+  {
+    "id": "deriv-chain-02",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Chain rule with a trig function",
+    "prompt": "Differentiate f(x) = sin(3x^2)",
+    "expr": "sin(3x^2)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "cos(3x^2) * d/dx(3x^2)",
+      "cos(3x^2) * 6x",
+      "6x cos(3x^2)"
+    ],
+    "answer": "6x cos(3x^2)",
+    "skills": [
+      "chain rule",
+      "trig derivatives"
+    ]
+  },
+  {
+    "id": "deriv-chain-03",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Chain rule with a logarithm",
+    "prompt": "Differentiate f(x) = ln(x^2 + 1)",
+    "expr": "ln(x^2 + 1)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "1/(x^2 + 1) * d/dx(x^2 + 1)",
+      "1/(x^2 + 1) * 2x",
+      "2x/(x^2 + 1)"
+    ],
+    "answer": "2x/(x^2 + 1)",
+    "skills": [
+      "chain rule",
+      "log derivatives"
+    ]
+  },
+  {
+    "id": "deriv-exp-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Exponential with a constant rate",
+    "prompt": "Differentiate f(x) = 5e^(2x)",
+    "expr": "5e^(2x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "5 e^(2x) d/dx(2x)",
+      "5 e^(2x) * 2",
+      "10e^(2x)"
+    ],
+    "answer": "10e^(2x)",
+    "skills": [
+      "exponential derivatives",
+      "chain rule"
+    ]
+  },
+  {
+    "id": "deriv-trig-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Derivative of tangent",
+    "prompt": "Differentiate f(x) = tan(4x)",
+    "expr": "tan(4x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "sec^2(4x) d/dx(4x)",
+      "sec^2(4x) * 4",
+      "4 sec^2(4x)"
+    ],
+    "answer": "4 sec^2(4x)",
+    "skills": [
+      "trig derivatives",
+      "chain rule"
+    ]
+  },
+  {
+    "id": "deriv-combo-01",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Product rule meets the chain rule",
+    "prompt": "Differentiate f(x) = x^2 e^(3x)",
+    "expr": "x^2 e^(3x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "d/dx(x^2) e^(3x) + x^2 d/dx(e^(3x))",
+      "2x e^(3x) + x^2 * 3e^(3x)",
+      "2x e^(3x) + 3x^2 e^(3x)"
+    ],
+    "answer": "2x e^(3x) + 3x^2 e^(3x)",
+    "skills": [
+      "product rule",
+      "chain rule",
+      "exponential derivatives"
+    ]
+  },
+  {
+    "id": "deriv-combo-02",
+    "topic": "derivatives",
+    "type": "derivative",
+    "title": "Product rule with two trig functions",
+    "prompt": "Differentiate f(x) = sin(x) cos(2x)",
+    "expr": "sin(x) cos(2x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "d/dx(sin(x)) cos(2x) + sin(x) d/dx(cos(2x))",
+      "cos(x) cos(2x) + sin(x) * (-sin(2x)) * 2",
+      "cos(x) cos(2x) - 2 sin(x) sin(2x)"
+    ],
+    "answer": "cos(x) cos(2x) - 2 sin(x) sin(2x)",
+    "skills": [
+      "product rule",
+      "chain rule",
+      "trig derivatives"
+    ]
+  },
+  {
+    "id": "int-power-01",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Power rule term by term",
+    "prompt": "Find the integral of 6x^2 - 4x + 5 dx",
+    "expr": "6x^2 - 4x + 5",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "6 x^3/3 - 4 x^2/2 + 5x + C",
+      "2x^3 - 2x^2 + 5x + C"
+    ],
+    "answer": "2x^3 - 2x^2 + 5x + C",
+    "skills": [
+      "power rule",
+      "sum rule"
+    ]
+  },
+  {
+    "id": "int-power-02",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Power rule with a negative exponent",
+    "prompt": "Find the integral of x^3 + 1/x^2 dx",
+    "expr": "x^3 + 1/x^2",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "x^4/4 + x^(-1)/(-1) + C",
+      "x^4/4 - 1/x + C"
+    ],
+    "answer": "x^4/4 - 1/x + C",
+    "skills": [
+      "power rule",
+      "negative exponents"
+    ]
+  },
+  {
+    "id": "int-usub-01",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Substitution with cosine",
+    "prompt": "Find the integral of 2x cos(x^2) dx",
+    "expr": "2x cos(x^2)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "sin(x^2) + C"
+    ],
+    "answer": "sin(x^2) + C",
+    "skills": [
+      "u-substitution",
+      "trig integrals"
+    ]
+  },
+  {
+    "id": "int-usub-02",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Substitution with a power",
+    "prompt": "Find the integral of x(x^2 + 1)^3 dx",
+    "expr": "x(x^2 + 1)^3",
+    "equation": null,
+    "var": "x",
+    "difficulty": 3,
+    "reference_steps": [
+      "(1/2) (x^2 + 1)^4/4 + C",
+      "(x^2 + 1)^4/8 + C"
+    ],
+    "answer": "(x^2 + 1)^4/8 + C",
+    "skills": [
+      "u-substitution",
+      "power rule"
+    ]
+  },
+  {
+    "id": "int-exp-01",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Exponential with a constant rate",
+    "prompt": "Find the integral of 4e^(3x) dx",
+    "expr": "4e^(3x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "4 * (1/3) e^(3x) + C",
+      "4e^(3x)/3 + C"
+    ],
+    "answer": "4e^(3x)/3 + C",
+    "skills": [
+      "exponential integrals"
+    ]
+  },
+  {
+    "id": "int-log-01",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Integral of 1/x",
+    "prompt": "Find the integral of 3/x + 2x dx, for x > 0",
+    "expr": "3/x + 2x",
+    "equation": null,
+    "var": "x",
+    "difficulty": 2,
+    "reference_steps": [
+      "3 ln(x) + 2 x^2/2 + C",
+      "3 ln(x) + x^2 + C"
+    ],
+    "answer": "3 ln(x) + x^2 + C",
+    "skills": [
+      "log integrals",
+      "power rule"
+    ]
+  },
+  {
+    "id": "int-trig-01",
+    "topic": "integrals",
+    "type": "integral",
+    "title": "Sine and cosine",
+    "prompt": "Find the integral of sin(x) - 2cos(x) dx",
+    "expr": "sin(x) - 2cos(x)",
+    "equation": null,
+    "var": "x",
+    "difficulty": 1,
+    "reference_steps": [
+      "-cos(x) - 2 sin(x) + C"
+    ],
+    "answer": "-cos(x) - 2 sin(x) + C",
+    "skills": [
+      "trig integrals"
+    ]
+  }
+]

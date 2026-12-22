@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+  <title>Line Three architecture</title>
+  <desc>Student lines go through the React UI, a Web Worker and Pyodide into the line_three_engine pipeline (parse, step checker, diagnosis, hint generator, spoiler guard) and the result returns to the UI. An optional LLM path passes through the same spoiler guard before reaching the chat panel.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2b3040"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2e7d4f"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b83a2e"/></marker>
+  </defs>
+  <rect width="1200" height="690" fill="#faf8f3"/>
+  <text x="30" y="38" font-size="22" font-weight="700" fill="#1f2430">How Line Three checks a solution</text>
+
+  <!-- browser frame -->
+  <rect x="30" y="60" width="1140" height="480" rx="14" fill="#ffffff" stroke="#9aa3b5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="50" y="86" font-size="14" font-weight="700" fill="#5b6478" letter-spacing="0.5">RUNS IN THE BROWSER TAB. NO ACCOUNT, NO KEY, NO UPLOAD.</text>
+
+  <!-- top row -->
+  <g font-size="17" fill="#1f2430" text-anchor="middle">
+    <rect x="60" y="110" width="190" height="72" rx="10" fill="#f3efe4" stroke="#8a8372" stroke-width="2"/>
+    <text x="155" y="142" font-weight="700">Student lines</text><text x="155" y="164" font-size="14" fill="#5b6478">one step per line</text>
+
+    <rect x="310" y="110" width="210" height="72" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="415" y="142" font-weight="700">React UI</text><text x="415" y="164" font-size="14" fill="#5b6478">editor, red pen, hints</text>
+
+    <rect x="580" y="110" width="210" height="72" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="685" y="142" font-weight="700">Web Worker</text><text x="685" y="164" font-size="14" fill="#5b6478">keeps the page responsive</text>
+
+    <rect x="850" y="110" width="250" height="72" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="975" y="142" font-weight="700">Pyodide</text><text x="975" y="164" font-size="14" fill="#5b6478">CPython + SymPy as WebAssembly</text>
+  </g>
+  <g stroke="#2b3040" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M250 146 H306"/><path d="M520 146 H576"/><path d="M790 146 H846"/>
+  </g>
+
+  <!-- engine -->
+  <rect x="60" y="232" width="1040" height="170" rx="12" fill="#fdfcf8" stroke="#2f5d8a" stroke-width="2"/>
+  <text x="80" y="258" font-size="16" font-weight="700" fill="#2f5d8a">line_three_engine</text>
+  <text x="222" y="258" font-size="14" fill="#5b6478">pure Python, SymPy only, deterministic</text>
+  <g font-size="16" fill="#1f2430" text-anchor="middle">
+    <rect x="80" y="288" width="170" height="86" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="165" y="322" font-weight="700">Parse</text><text x="165" y="344" font-size="13" fill="#5b6478">plain text to SymPy</text>
+    <rect x="275" y="288" width="170" height="86" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="360" y="322" font-weight="700">Step checker</text><text x="360" y="344" font-size="13" fill="#5b6478">first line that breaks</text>
+    <rect x="470" y="288" width="170" height="86" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="555" y="322" font-weight="700">Diagnosis</text><text x="555" y="344" font-size="13" fill="#5b6478">names the likely mistake</text>
+    <rect x="665" y="288" width="170" height="86" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="750" y="322" font-weight="700">Hint generator</text><text x="750" y="344" font-size="13" fill="#5b6478">3 levels, Socratic</text>
+    <rect x="860" y="288" width="220" height="86" rx="10" fill="#fbeceb" stroke="#b83a2e" stroke-width="2.5"/>
+    <text x="970" y="322" font-weight="700" fill="#8f2a20">Spoiler guard</text><text x="970" y="344" font-size="13" fill="#5b6478">blocks the corrected line</text>
+  </g>
+  <g stroke="#2b3040" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M250 331 H271"/><path d="M445 331 H466"/><path d="M640 331 H661"/><path d="M835 331 H856"/>
+  </g>
+
+  <!-- down / up between Pyodide and engine -->
+  <path d="M975 182 V228" stroke="#2b3040" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="987" y="212" font-size="13" fill="#5b6478">problem + lines</text>
+  <path d="M415 228 V186" stroke="#2e7d4f" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+  <text x="427" y="212" font-size="13" fill="#2e7d4f" font-weight="700">result: first wrong line, mistake, hint (JSON via worker)</text>
+
+  <!-- optional lane -->
+  <text x="60" y="452" font-size="15" font-weight="700" fill="#5b6478">Optional, off by default</text>
+  <text x="60" y="474" font-size="13" fill="#5b6478">Talk it through, Scan handwritten work</text>
+  <text x="60" y="494" font-size="13" fill="#5b6478">Every reply is checked before you see it</text>
+
+  <rect x="560" y="450" width="230" height="64" rx="10" fill="#e8f0fa" stroke="#2f5d8a" stroke-width="2"/>
+  <text x="675" y="478" font-size="16" font-weight="700" fill="#1f2430" text-anchor="middle">Chat panel</text>
+  <text x="675" y="498" font-size="13" fill="#5b6478" text-anchor="middle">part of the React UI</text>
+
+  <rect x="850" y="450" width="250" height="64" rx="10" fill="#fbeceb" stroke="#b83a2e" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="975" y="478" font-size="16" font-weight="700" fill="#8f2a20" text-anchor="middle">Spoiler guard</text>
+  <text x="975" y="498" font-size="13" fill="#5b6478" text-anchor="middle">same SymPy check as above</text>
+  <path d="M975 402 V446" stroke="#b83a2e" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#r)"/>
+  <path d="M846 482 H794" stroke="#2b3040" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#a)"/>
+
+  <!-- LLM outside -->
+  <rect x="850" y="588" width="250" height="64" rx="10" fill="#f3efe4" stroke="#8a8372" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="975" y="616" font-size="16" font-weight="700" fill="#1f2430" text-anchor="middle">LLM provider</text>
+  <text x="975" y="636" font-size="13" fill="#5b6478" text-anchor="middle">bring your own key</text>
+  <path d="M975 584 V518" stroke="#2b3040" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-end="url(#a)"/>
+  <text x="987" y="556" font-size="13" fill="#5b6478">draft reply or photo transcript</text>
+  <text x="560" y="620" font-size="13" fill="#5b6478">Only this path sends anything off the device,</text>
+  <text x="560" y="640" font-size="13" fill="#5b6478">and only when you add a key and use it.</text>
+</svg>
